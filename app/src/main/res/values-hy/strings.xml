@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_search">Որոնում</string>
+    <string name="shortcut_downloads">Ներբեռնումներ</string>
+    <string name="widget_title">Շարունակել դիտումը</string>
+    <string name="widget_description">Տեսանյութը, որը դիտում էիք, և որոնում</string>
+</resources>

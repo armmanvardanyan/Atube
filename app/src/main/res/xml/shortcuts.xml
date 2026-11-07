@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="search"
+        android:icon="@drawable/sc_search"
+        android:shortcutShortLabel="@string/shortcut_search">
+        <intent
+            android:action="com.atube.SEARCH"
+            android:targetClass="com.atube.Main"
+            android:targetPackage="com.atube" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="downloads"
+        android:icon="@drawable/sc_download"
+        android:shortcutShortLabel="@string/shortcut_downloads">
+        <intent
+            android:action="com.atube.DOWNLOADS"
+            android:targetClass="com.atube.Main"
+            android:targetPackage="com.atube" />
+    </shortcut>
+</shortcuts>

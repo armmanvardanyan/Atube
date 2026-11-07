@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android TV's home row: 320 x 180 dp, the launcher icon's color with its "A" in the middle -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/launcher_bg" />
+            <size android:width="320dp" android:height="180dp" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_fg" android:gravity="center" android:width="180dp" android:height="180dp" />
+</layer-list>

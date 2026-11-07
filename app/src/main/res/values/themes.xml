@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose draws everything; these themes only cover the window before the first frame (and the splash screen).
+         Main picks one by the app's own Light/Dark mode; System follows the phone. -->
+    <style name="Theme.Atube" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="Theme.Atube.Light" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+    <style name="Theme.Atube.Dark" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <color name="launcher_bg">#2F6BFF</color>
+    <!-- App icon colors (Settings › Appearance; AppIcon) -->
+    <color name="launcher_violet">#7E57C2</color>
+    <color name="launcher_red">#E53935</color>
+    <color name="launcher_orange">#F4511E</color>
+    <color name="launcher_green">#2E7D32</color>
+    <color name="launcher_graphite">#424242</color>
+</resources>

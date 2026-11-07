@@ -1,0 +1,1164 @@
+hide premieres	скрыть премьеры
+hide watched	скрыть просмотренные
+Hide titles with 	Скрыть названия со словами 
+only {}–{} min	только {}–{} мин.
+only over {} min	только дольше {} мин.
+only under {} min	только короче {} мин.
+hide live streams	скрыть трансляции
+Nothing to change	Менять нечего
+Checking Gemini Nano…	Проверяем Gemini Nano…
+Gemini Nano needs a one-time download. It's large, so use Wi-Fi.	Gemini Nano нужно скачать один раз. Файл большой, используйте Wi-Fi.
+Gemini Nano isn't available on this phone yet. Update Android AICore in the Play Store.	Gemini Nano пока недоступна на этом телефоне. Обновите Android AICore в Play Маркете.
+Downloading Gemini Nano…	Скачиваем Gemini Nano…
+Downloading Gemini Nano: {}% of {} MB	Скачиваем Gemini Nano: {}% из {} МБ
+Gemini Nano is busy. Try again in a minute.	Gemini Nano занята. Повторите через минуту.
+Gemini Nano only works while Atube is on screen.	Gemini Nano работает, только пока Atube на экране.
+Android's limit for Gemini Nano is used up for now. Try again later.	Лимит Android для Gemini Nano пока исчерпан. Повторите позже.
+Not enough free space to download Gemini Nano.	Недостаточно места, чтобы скачать Gemini Nano.
+Update Android AICore in the Play Store, then try again.	Обновите Android AICore в Play Маркете и повторите.
+Gemini Nano isn't available on this phone.	Gemini Nano недоступна на этом телефоне.
+That was too long for Gemini Nano.	Это слишком длинно для Gemini Nano.
+This video has no captions to read.	У этого видео нет субтитров.
+Captions: HTTP {}	Субтитры: HTTP {}
+This video's captions are empty.	Субтитры этого видео пустые.
+Reading part {} of {}…	Читаем часть {} из {}…
+Putting it together…	Собираем итог…
+Gemini Nano didn't find separate topics in this video.	Gemini Nano не нашла в этом видео отдельных тем.
+No comments to read.	Нет комментариев.
+No Gemini model to use	Нет модели Gemini
+Gemini's free limit is used up for now	Бесплатный лимит Gemini пока исчерпан
+Gemini is busy right now, try again in a minute	Gemini сейчас занят, повторите через минуту
+The Gemini API key isn't valid	Ключ API Gemini недействителен
+Gemini answered HTTP {}	Ответ Gemini: HTTP {}
+Translate: HTTP {}	Перевод: HTTP {}
+Gemini: {}. Using the captions and Google Translate instead.	Gemini: {}. Используем субтитры и Google Переводчик.
+Gemini is listening…	Gemini слушает…
+Gemini heard nothing to translate	Gemini не услышал, что переводить
+Translating to {}…	Переводим на {}…
+AI	ИИ
+Gemini Nano, on this phone. It reads the video's captions here; what it reads and writes isn't sent anywhere.	Gemini Nano на этом телефоне. Она читает субтитры видео здесь; ничего из прочитанного и написанного никуда не отправляется.
+Download Gemini Nano	Скачать Gemini Nano
+Summary	Краткое содержание
+Reading the captions…	Читаем субтитры…
+Summarize	Кратко
+Ask this video	Спросить о видео
+Looking for the answer…	Ищем ответ…
+What did they say about…?	Что там говорили про…?
+Ask	Спросить
+Chapters	Главы
+Made {} chapters; they're on the seek bar.	Глав создано: {}. Они на шкале времени.
+This video already has chapters.	В этом видео уже есть главы.
+Finding the topics…	Ищем темы…
+Make chapters	Создать главы
+Comments	Комментарии
+Reading the comments…	Читаем комментарии…
+Summarize comments	Кратко о комментариях
+Downloads	Скачанные
+New videos	Новые видео
+not available in your country	недоступно в вашей стране
+{} views	Просмотров: {}
+Stop selecting	Отменить выбор
+Tap videos to pick them	Нажимайте на видео, чтобы выбрать
+{} selected	Выбрано: {}
+Select all	Выбрать все
+Add to queue	В очередь
+{} added to the queue	Добавлено в очередь: {}
+Undo	Отменить
+Save	Сохранить
+Download	Скачать
+Watched	Просмотрено
+{} marked as watched	Отмечено как просмотренное: {}
+Hide	Скрыть
+{} hidden	Скрыто: {}
+Download {}	Скачать {}
+{} and {} more	{} и ещё {}
+Added to Downloads	Добавлено в скачанные
+Video hidden	Видео скрыто
+Plays next	Будет следующим
+Play next	Воспроизвести далее
+Play as audio	Слушать как аудио
+Play on {}	Смотреть на {}
+Save to playlist	Сохранить в плейлист
+Share	Поделиться
+Go to channel	Перейти на канал
+Cancel reminder	Отменить напоминание
+Reminder cancelled	Напоминание отменено
+Remind me	Напомнить
+YouTube didn't say when it starts	YouTube не сообщил, когда начало
+You'll get a notification when it starts	Вы получите уведомление, когда начнётся
+Mark as unwatched	Отметить как непросмотренное
+Mark as watched	Отметить как просмотренное
+Marked as unwatched	Отмечено как непросмотренное
+Marked as watched	Отмечено как просмотренное
+Removed from {}	Удалено из {}
+Don't show this channel	Не показывать этот канал
+This channel	Этот канал
+{} won't show in your feeds	{} не будет показываться в ваших лентах
+Select	Выбрать
+Unsubscribed from {}	Вы отписались от {}
+Retry	Повторить
+Unsubscribe	Отписаться
+Subscribe	Подписаться
+Show this channel again	Снова показывать этот канал
+{} shows in your feeds again	{} снова показывается в ваших лентах
+Getting the list…	Получаем список…
+Nothing to download	Нечего скачивать
+This playlist is empty	Этот плейлист пуст
+Play all	Воспроизвести все
+Shuffle	Перемешать
+{} videos play next	Видео в очереди далее: {}
+Download all	Скачать все
+✓ Remove videos once watched	✓ Удалять просмотренные видео
+Remove videos once watched	Удалять просмотренные видео
+{} keeps watched videos	{} сохраняет просмотренные видео
+Watched videos leave {}	Просмотренные видео удаляются из {}
+Delete playlist	Удалить плейлист
+{} deleted	Удалено: {}
+Save the looped part	Сохранить повторяемый фрагмент
+{}–{}, best quality	{}–{}, лучшее качество
+Subscriptions filters	Фильтры подписок
+Length	Длительность
+Any	Любая
+Under 4 min	До 4 мин.
+4–20 min	4–20 мин.
+Over 20 min	Более 20 мин.
+Clear	Сбросить
+Live, upcoming and watched videos	Трансляции, предстоящие и просмотренные видео
+Hidden from every feed or not: Settings › Feeds & content	Скрывать из всех лент или нет: Настройки › Ленты и контент
+A length filter reads each channel's Videos tab instead of its feed, so updating takes longer.	С фильтром по длительности читается вкладка «Видео» каждого канала, а не его лента, поэтому обновление дольше.
+Describe what to hide (AI)	Опишите, что скрыть (ИИ)
+no reaction videos or anything over 30 minutes	без видео-реакций и всего длиннее 30 минут
+Turn into rules	Превратить в правила
+Apply	Применить
+Cancel	Отмена
+New group	Новая группа
+Edit group	Изменить группу
+Name	Название
+Subscribe to some channels first.	Сначала подпишитесь на какие-нибудь каналы.
+Delete	Удалить
+Save {}	Сохранить {}
+Save to a playlist	Сохранить в плейлист
+On this phone	На этом телефоне
+Saved to {}	Сохранено в {}
+New playlist	Новый плейлист
+Create	Создать
+Your YouTube account	Ваш аккаунт YouTube
+Couldn't load them: {}	Не удалось загрузить: {}
+Couldn't change {}: {}	Не удалось изменить {}: {}
+LIVE	В ЭФИРЕ
+Starts 	Начнётся 
+Upcoming	Скоро
+Shorts	Shorts
+Downloaded	Скачано
+Selected	Выбрано
+Not selected	Не выбрано
+Open {}	Открыть {}
+{} subscribers	Подписчиков: {}
+Playlist	Плейлист
+Added to the queue	Добавлено в очередь
+Nothing here	Здесь ничего нет
+You're all caught up	Вы всё посмотрели
+Older videos below	Ниже видео постарше
+New since your last visit	Новое с вашего прошлого визита
+Refresh	Обновить
+Couldn't update: {}	Не удалось обновить: {}
+Subscribed	Вы подписаны
+All	Все
+Import subscriptions	Импорт подписок
+From Google Takeout, NewPipe, LibreTube or FreeTube	Из Google Takeout, NewPipe, LibreTube или FreeTube
+No subscriptions yet	Подписок пока нет
+Subscribe on a channel's page.	Подпишитесь на странице канала.
+Continue watching	Продолжить просмотр
+Remove from Continue watching	Убрать из «Продолжить просмотр»
+Removed	Удалено
+{} left	Осталось {}
+Welcome to Atube	Добро пожаловать в Atube
+No ads, no account needed. Bring your subscriptions and Home fills with their new videos.	Без рекламы и без аккаунта. Перенесите подписки, и на главной появятся их новые видео.
+Sign in	Войти
+Not now	Не сейчас
+No recommendations yet	Рекомендаций пока нет
+Picked for you	Подобрано для вас
+Latest from your channels	Новое на ваших каналах
+For you	Для вас
+For you is made on this phone from what you watch, without an account.	«Для вас» составляется на этом телефоне по тому, что вы смотрите, без аккаунта.
+Sign in for your own recommendations. Until then, Home shows the newest videos of the channels you follow on this phone.	Войдите, чтобы получать свои рекомендации. А пока на главной новейшие видео каналов, на которые вы подписаны на этом телефоне.
+Nothing on Home yet	На главной пока пусто
+Search for something to watch, or follow channels and their new videos show here.	Найдите, что посмотреть, или подпишитесь на каналы, и их новые видео появятся здесь.
+Search	Поиск
+Edit	Изменить
+Filters (on)	Фильтры (вкл.)
+Filters	Фильтры
+No new videos	Новых видео нет
+FOLLOWING	ПОДПИСКИ
+Your channels, together.	Ваши каналы вместе.
+The latest uploads from the creators you follow.	Новые видео авторов, на которых вы подписаны.
+Swipe a video right to add it to the queue, or left to hide it.	Смахните видео вправо, чтобы добавить в очередь, или влево, чтобы скрыть.
+Subscribe on a channel's page, or bring them from Google Takeout, NewPipe, LibreTube or FreeTube.	Подпишитесь на странице канала или перенесите подписки из Google Takeout, NewPipe, LibreTube или FreeTube.
+Updating {}	Обновляем {}
+Search YouTube	Поиск на YouTube
+Videos, channels and playlists	Видео, каналы и плейлисты
+No results for “{}”	По запросу «{}» ничего не найдено
+Clear filters	Сбросить фильтры
+More	Ещё
+{} · on this phone	{} · на этом телефоне
+A channel you follow	Ваша подписка
+On YouTube	На YouTube
+Type	Тип
+Videos	Видео
+Channels	Каналы
+Playlists	Плейлисты
+Upload date	Дата загрузки
+Any time	За всё время
+Last hour	За последний час
+Today	Сегодня
+This week	На этой неделе
+This month	В этом месяце
+This year	В этом году
+Any length	Любая длительность
+Under 3 minutes	Меньше 3 минут
+3 to 20 minutes	От 3 до 20 минут
+Over 20 minutes	Больше 20 минут
+Order	Порядок
+Relevance	По релевантности
+Popularity	По популярности
+is live	в эфире
+A channel	Канал
+New	Новое
+New videos from the channels you subscribe to on this phone. Sign in for your account's notifications.	Новые видео каналов, на которые вы подписаны на этом телефоне. Войдите, чтобы видеть уведомления аккаунта.
+No notifications yet	Уведомлений пока нет
+Subscribe to channels to see their new videos here	Подпишитесь на каналы, чтобы видеть здесь их новые видео
+Nothing here yet	Здесь пока ничего нет
+No videos match	Подходящих видео нет
+Posts	Записи
+No posts	Нет записей
+About	О канале
+No videos	Нет видео
+This channel's videos can't be played as a list	Видео этого канала нельзя воспроизвести списком
+No videos to play	Нет видео для воспроизведения
+Search {}	Поиск: {}
+Download the newest…	Скачать новейшие…
+Download the newest from {}	Скачать новейшие с канала {}
+{} videos	Видео: {}
+{}: newest {}	{}: новейшие {}
+Stop searching	Закрыть поиск
+New-video alerts are on (every 3 hours)	Оповещения о новых видео включены (каждые 3 часа)
+live streams and premieres	трансляции и премьеры
+Notifications from {}	Уведомления от {}
+New-video alerts are off	Оповещения о новых видео выключены
+Live streams and premieres	Трансляции и премьеры
+None	Нет
+Notifications from {}: {}	Уведомления от {}: {}
+{} likes	Отметок «Нравится»: {}
+Links	Ссылки
+More info	Подробнее
+No more auto-downloads from {}	Больше нет автоскачивания с канала {}
+New videos from {} will download on Wi-Fi	Новые видео канала {} будут скачиваться по Wi-Fi
+Auto-download	Автоскачивание
+Nothing is playing	Ничего не воспроизводится
+Pick a video in Atube's media screen or on your phone.	Выберите видео на экране медиа Atube или на телефоне.
+Continue: {}	Продолжить: {}
+Previous video	Предыдущее видео
+Back 10 seconds	Назад на 10 секунд
+Pause	Пауза
+Play	Смотреть
+Forward 10 seconds	Вперёд на 10 секунд
+Next video	Следующее видео
+Could you say a little more about what you'd like to watch?	Расскажите чуть подробнее, что вы хотите посмотреть?
+Thinking…	Думаю…
+Searching: {}	Ищем: {}
+Nothing came up for {}. Try describing it differently.	По запросу {} ничего не нашлось. Попробуйте описать иначе.
+Choosing the best ones…	Выбираем лучшее…
+Gemini didn't pick anything. Try asking differently.	Gemini ничего не выбрал. Попробуйте спросить иначе.
+A 10-minute explainer on black holes, not too technical	10-минутный рассказ о чёрных дырах, без сложных терминов
+Relaxing piano music for studying, at least an hour	Спокойная фортепианная музыка для учёбы, минимум час
+Honest reviews of the Xiaomi 15 camera	Честные обзоры камеры Xiaomi 15
+Easy Armenian dinner recipes	Простые рецепты армянского ужина
+Ask Gemini	Спросить Gemini
+Describe a video in your own words, and Gemini searches YouTube and picks what fits. It needs a free Gemini API key 	Опишите видео своими словами, и Gemini поищет на YouTube и выберет подходящее. Нужен бесплатный ключ API Gemini 
+from Google AI Studio: get one, then paste it in Settings › AI.	из Google AI Studio: получите его и вставьте в Настройки › ИИ.
+Get a free key	Получить ключ
+Settings	Настройки
+Describe what you'd like to watch. Gemini turns it into YouTube searches and picks the videos that fit.	Опишите, что хотите посмотреть. Gemini превратит это в поиск на YouTube и выберет подходящие видео.
+Your messages go to Google's Gemini; the searches run in Atube.	Ваши сообщения уходят в Gemini от Google; поиск выполняется в Atube.
+Try again	Повторить
+Describe the video you want	Опишите нужное видео
+Send	Отправить
+History	История
+YOUR DAILY PLAYLIST	ВАШ ПЛЕЙЛИСТ ДНЯ
+Find your next favorite.	Найдите новое любимое.
+Fresh discoveries. Familiar channels. Your own pace.	Свежие находки. Знакомые каналы. В вашем темпе.
+Search videos, music and channels	Поиск видео, музыки и каналов
+Best variable bitrate, about 245 kbps	Лучший переменный битрейт, около 245 кбит/с
+Constant bitrate, for older players	Постоянный битрейт, для старых плееров
+Original AAC, not re-encoded	Исходный AAC, без перекодирования
+Original and best quality, not re-encoded	Исходное и лучшее качество, без перекодирования
+Best {}	Лучшее {}
+Best	Лучшее
+Up to {}p	До {}p
+Unknown error	Неизвестная ошибка
+Preparing engine…	Готовим движок…
+Updating yt-dlp…	Обновляем yt-dlp…
+Queued	В очереди
+Starting…	Запуск…
+Nothing was downloaded	Ничего не скачано
+ · {} left	 · осталось {}
+Failed	Ошибка
+Saved {} of {} to Download/Atube	Сохранено {} из {} в Download/Atube
+Saved to Download/Atube	Сохранено в Download/Atube
+Phone	Телефон
+SD card	SD-карта
+Offline mix	Офлайн-микс
+MediaStore insert failed	Не удалось записать в MediaStore
+%.1f GB	%.1f ГБ
+%.0f MB	%.0f МБ
+Music	Музыка
+Clips	Фрагменты
+Mix	Микс
+READY WHEN YOU ARE	ГОТОВО, КОГДА ВЫ ГОТОВЫ
+Your videos and music, even without a connection.	Ваши видео и музыка, даже без интернета.
+Downloading	Скачивается
+Saved	Сохранённые
+Nothing saved yet	Пока ничего не сохранено
+Tap ⋮ on any video and choose Download.	Нажмите ⋮ у любого видео и выберите «Скачать».
+{} saved	Сохранено: {}
+{} free on the phone	Свободно на телефоне: {}
+Save to: 	Куда: 
+Movies & Music	Фильмы и музыка
+Save downloads to	Куда сохранять
+Files already saved stay where they are	Уже сохранённые файлы останутся на месте
+Movies/Atube and Music/Atube	Movies/Atube и Music/Atube
+a part	фрагмент
+without sponsors	без спонсоров
+Open with…	Открыть с помощью…
+No app can share these	Нет приложения, чтобы поделиться
+Deleted	Удалено
+Paused	Приостановлено
+Waiting for a network connection…	Ожидание подключения к сети…
+Waiting…	Ожидание…
+Resume	Продолжить
+Download removed	Загрузка удалена
+Download cancelled	Загрузка отменена
+Remove	Удалить
+No app can open this file	Нет приложения, чтобы открыть файл
+Pause or play	Пауза или воспроизведение
+Next or previous video	Следующее или предыдущее видео
+Chapter after or before	Следующая или предыдущая глава
+Fullscreen or mini player	Полный экран или мини-плеер
+Up next	Далее
+Speed	Скорость
+Close it	Закрыть
+Brightness and volume	Яркость и громкость
+Nothing	Ничего
+Two-finger tap	Касание двумя пальцами
+Two fingers left or right	Два пальца влево или вправо
+Two fingers up or down	Два пальца вверх или вниз
+Double-tap the middle	Двойное касание в центре
+Swipe up in fullscreen	Смахивание вверх в полноэкранном режиме
+Swipe the sides in fullscreen	Смахивание по краям в полноэкранном режиме
+Swipe the mini player sideways	Смахивание мини-плеера вбок
+Volume {}%	Громкость {}%
+Brightness {}%	Яркость {}%
+YouTube video	Видео YouTube
+Imported	Импортировано
+{} channels	Каналов: {}
+{} playlists	Плейлистов: {}
+{} watched videos	Просмотренных видео: {}
+nothing new	ничего нового
+That file isn't an export Atube can read	Atube не может прочитать этот файл экспорта
+Imported {}	Импортировано: {}
+Signed in	Вы вошли
+Not signed in	Вы не вошли
+Your recommendations, subscriptions, history and playlists	Ваши рекомендации, подписки, история и плейлисты
+Videos play without an account. Sign in on Google's own page for yours.	Видео воспроизводятся без аккаунта. Чтобы видеть своё, войдите на странице Google.
+Sign in from {}	Вход с устройства {}
+Use {}'s Google sign-in here? It replaces any account signed in here. Google may sign both devices out if it notices.	Использовать здесь вход в Google с устройства {}? Он заменит аккаунт, в который вы вошли здесь. Google может выйти из аккаунта на обоих устройствах, если заметит.
+Signed in as {}	Вы вошли как {}
+Couldn't sign in: {}	Не удалось войти: {}
+Use it	Использовать
+No	Нет
+Sign out	Выйти
+Sign out? Signing in again goes through Google's page.	Выйти? Повторный вход будет через страницу Google.
+Signed out	Вы вышли
+Incognito	Инкогнито
+No history, searches or resume points while it's on	Пока включено, нет истории, поиска и точек возобновления
+Describe what you'd like to watch	Опишите, что хотите посмотреть
+YOUR COLLECTION	ВАША КОЛЛЕКЦИЯ
+Library	Библиотека
+Everything you have watched and saved, in one place.	Всё, что вы посмотрели и сохранили, в одном месте.
+History (incognito)	История (инкогнито)
+View all	Все
+Videos you watch show up here.	Здесь появятся видео, которые вы смотрите.
+Remove from history	Удалить из истории
+Removed from history	Удалено из истории
+Watch later	Смотреть позже
+Your account	Ваш аккаунт
+Liked videos	Понравившиеся
+Playlists on this phone, no account needed: tap ⋮ on a video, then Save to playlist.	Плейлисты на этом телефоне, без аккаунта: нажмите ⋮ у видео, затем «Сохранить в плейлист».
+{} removed from history	Удалено из истории: {}
+Search your history	Поиск по истории
+Nothing new is kept: no history, searches or resume points. It ends when Atube restarts, or after 90 minutes away.	Ничего нового не сохраняется: ни истории, ни поиска, ни точек возобновления. Режим закончится, когда Atube перезапустится или после 90 минут отсутствия.
+History cleared	История очищена
+Clear all history	Очистить всю историю
+No history yet	История пока пуста
+Nothing matches “{}”	По запросу «{}» ничего нет
+Remove from {}	Удалить из {}
+{} removed from {}	{}: удалено из {}
+Rename	Переименовать
+Remove when watched	Удалять после просмотра
+Unwatched only	Только непросмотренные
+No videos yet	Видео пока нет
+Tap ⋮ on a video, then Save to playlist.	Нажмите ⋮ у видео, затем «Сохранить в плейлист».
+All watched	Всё просмотрено
+Turn off Unwatched only to see them.	Отключите «Только непросмотренные», чтобы их увидеть.
+Move up	Выше
+Move down	Ниже
+ {} min	 {} мин.
+{} min	{} мин.
+Show the last 30 days	Показать последние 30 дней
+Watched this week: {}	Просмотрено за неделю: {}
+{} {} than last week	На {} {}, чем на прошлой неделе
+Watch time, 30 days	Время просмотра, 30 дней
+{} in all, {} a day	Всего {}, в день {}
+Watched most	Чаще всего
+Counted on this phone (and your other devices, once synced). Settings › History & privacy sets a limit, breaks and bedtime.	Считается на этом телефоне (и на других ваших устройствах после синхронизации). Лимит, перерывы и время сна: Настройки › История и конфиденциальность.
+Chat: HTTP {}	Чат: HTTP {}
+Chat ended	Чат завершён
+This isn't an Atube backup	Это не резервная копия Atube
+Lyrics: HTTP {}	Текст песни: HTTP {}
+Lyrics: LRCLIB is busy	Текст песни: LRCLIB занят
+Channel	Канал
+Notifications	Уведомления
+Subscriptions	Подписки
+Continue	Продолжить
+Atube is locked	Atube заблокирован
+Unlock	Разблокировать
+Unlock Atube	Разблокировать Atube
+Not a YouTube video, playlist or channel link	Это не ссылка на видео, плейлист или канал YouTube
+Incognito ended after 90 minutes away	Инкогнито выключен после 90 минут отсутствия
+Sign-in cancelled	Вход отменён
+Close suggestions	Закрыть подсказки
+Back	Назад
+Search (incognito)	Поиск (инкогнито)
+Search by voice	Голосовой поиск
+New chat	Новый чат
+Offline · what's saved still plays	Офлайн · сохранённое по-прежнему воспроизводится
+Incognito is off	Инкогнито выключен
+Incognito is on. Turn it off	Инкогнито включён. Выключить
+Notifications, {} new	Уведомления, новых: {}
+signed in	вход выполнен
+Account, {}	Аккаунт, {}
+Account	Аккаунт
+Ask Gemini: “{}”	Спросить Gemini: «{}»
+Search on {}	Поиск на устройстве {}
+{} · playlist	{} · плейлист
+Use “{}”	Подставить «{}»
+YouTube is rate-limiting this network. Try again later.	YouTube ограничивает запросы из этой сети. Повторите позже.
+Age-restricted video: YouTube only plays it to signed-in accounts.	Видео с возрастным ограничением: YouTube показывает его только после входа в аккаунт.
+This video isn't available.	Это видео недоступно.
+Network error: {}	Ошибка сети: {}
+Video paused: the car is moving	Видео на паузе: автомобиль движется
+Forced to the backup player (debug)	Принудительно резервный плеер (отладка)
+Resumed at {}	Продолжено с {}
+Start over	Сначала
+Chapter	Глава
+Trying the backup player…	Пробуем резервный плеер…
+The backup player found no streams either	Резервный плеер тоже не нашёл потоков
+Video	Видео
+Player closed	Плеер закрыт
+sound only	только звук
+silence skipping	пропуск тишины
+no silence skipping	без пропуска тишины
+no captions	без субтитров
+{} captions	субтитры: {}
+Always {} for {}?	Всегда «{}» для {}?
+Always	Всегда
+Subtitles unavailable: {}	Субтитры недоступны: {}
+Sleep timer: 10 more minutes	Таймер сна: ещё 10 минут
+Daily limit reached ({})	Дневной лимит исчерпан ({})
+15 more minutes	Ещё 15 минут
+Time for a break?	Пора сделать перерыв?
+Keep watching	Смотреть дальше
+It's past bedtime	Уже пора спать
+Sleep in 15 min	Сон через 15 мин.
+No playable stream	Нет воспроизводимого потока
+Back {} seconds	Назад на {} с
+Forward {} seconds	Вперёд на {} с
+Player settings	Настройки плеера
+Exit fullscreen	Выйти из полноэкранного режима
+Fullscreen	Во весь экран
+Minimize	Свернуть
+Next frame	Следующий кадр
+Previous frame	Предыдущий кадр
+Change the speed	Изменить скорость
+☾ {} min	☾ {} мин.
+Sleep timer	Таймер сна
+Set loop end	Конец повтора
+End the looped part here	Закончить повтор здесь
+Loop {}–{}  ✕	Повтор {}–{}  ✕
+Stop looping	Остановить повтор
+Skips silence  ✕	Пропуск тишины  ✕
+Stop skipping silence	Не пропускать тишину
+Silences play again	Тишина снова воспроизводится
+Frame by frame  ✕	По кадрам  ✕
+Stop going frame by frame	Выйти из покадрового режима
+Backup player	Резервный плеер
+About the backup player	О резервном плеере
+yt-dlp found this video's streams; quality, captions and chapters aren't available	yt-dlp нашёл потоки этого видео; качество, субтитры и главы недоступны
+There's no picture to save	Нет кадра, чтобы сохранить
+Frame saved to Pictures/Atube	Кадр сохранён в Pictures/Atube
+View	Открыть
+Couldn't save the frame	Не удалось сохранить кадр
+Up next in {}	Далее через {}
+Play now	Смотреть сейчас
+Skipped: {}	Пропущено: {}
+Playing	Воспроизводится
+Nothing up next	Далее ничего нет
+No chapters	Нет глав
+Last chapter	Последняя глава
+First chapter	Первая глава
+From the start	С начала
+2× speed	Скорость 2×
+Zoomed to fill	Увеличено по экрану
+Whole picture	Всё изображение
+Tap to unlock	Нажмите, чтобы разблокировать
+Video is off while the car is moving	Видео отключено, пока автомобиль движется
+Captions are off. Turn them on	Субтитры выключены. Включить
+Captions are on. Turn them off	Субтитры включены. Выключить
+Speed, {}×	Скорость {}×
+Repeat: {}	Повтор: {}
+Sound only is on	Только звук включён
+Sound only	Только звук
+Lock the screen	Заблокировать экран
+this part	этот фрагмент
+Skip {} ›	Пропустить: {} ›
+Skip this part	Пропустить фрагмент
+Save frame	Сохранить кадр
+Save this frame	Сохранить этот кадр
+Jump to highlight	К самому интересному
+Jump to the video's highlight	Перейти к самому интересному в видео
+Highlight, {}	Самое интересное, {}
+Most replayed	Чаще всего пересматривают
+Jump to the most replayed part	Перейти к самому пересматриваемому фрагменту
+Most replayed, {}	Чаще всего пересматривают, {}
+● LIVE	● В ЭФИРЕ
+LIVE · −{}	В ЭФИРЕ · −{}
+Go to live	К прямому эфиру
+Picture in picture	Картинка в картинке
+Open the comments	Открыть комментарии
+Open Up next	Открыть «Далее»
+Quarter-speed scrubbing	Перемотка в 1/4 скорости
+Half-speed scrubbing	Перемотка в 1/2 скорости
+Undo the skip	Отменить пропуск
+Video id	ID видео
+{} · client {}	{} · клиент {}
+Resolution	Разрешение
+Codecs	Кодеки
+Bitrate	Битрейт
+Decoder	Декодер
+Dropped frames	Пропущенные кадры
+Bandwidth	Пропускная способность
+Buffer	Буфер
+{} segments	Сегментов: {}
+Off	Выкл.
+Pauses in {} min · shake for 10 more	Пауза через {} мин. · встряхните, чтобы добавить 10
+At the end of this video	В конце этого видео
+At the end of this chapter	В конце этой главы
+skips silence	пропуск тишины
+Quality	Качество
+Captions	Субтитры
+Translate what's said	Перевод речи
+Audio track	Звуковая дорожка
+Sound	Звук
+Repeat	Повтор
+Zoom	Масштаб
+More speeds	Другая скорость
+Slower	Медленнее
+Faster	Быстрее
+Fill	Заполнить
+Stretch	Растянуть
+Fit	Вписать
+Playing your downloaded copy	Воспроизводится скачанная копия
+Without the sponsored parts. 	Без спонсорских вставок. 
+Tap to stream it instead	Нажмите, чтобы смотреть онлайн
+Offline	Офлайн
+Auto · 	Авто · 
+ · mobile data	 · моб. данные
+Translated · {}	Перевод · {}
+Original	Оригинал
+Repeat and timer	Повтор и таймер
+Shuffle the queue	Перемешать очередь
+{} videos queued	Видео в очереди: {}
+Loop a part	Повтор фрагмента
+Starts here; then tap “Set loop end” on the video	Начало здесь; затем нажмите «Конец повтора» на видео
+From {}: tap to end it here	От {}: нажмите, чтобы закончить здесь
+{}–{}: tap to stop	{}–{}: нажмите, чтобы остановить
+From {}	От {}
+Saves data; the picture stops	Экономит трафик; изображение останавливается
+Skip silence	Пропускать тишину
+Talks and podcasts go faster	Разговоры и подкасты идут быстрее
+Picture	Изображение
+Frame by frame	Покадрово
+The seek buttons step one frame	Кнопки перемотки сдвигают на один кадр
+This picture, in your gallery	Этот кадр — в галерею
+Stats for nerds	Статистика для сисадминов
+Remembered for {}	Запомнено на {}
+Forget	Забыть
+Auto	Авто
+Translate what's said and sung	Перевод речи и песен
+Into your language	На ваш язык
+Gemini listens to the video and translates what's said or sung, even without captions. Gemini gets the video's link. 	Gemini слушает видео и переводит речь и пение, даже без субтитров. Gemini получает ссылку на видео. 
+Each line shows under the original, and the next videos follow in the same language.	Каждая строка показывается под оригиналом, и следующие видео идут на том же языке.
+Each line shows under the original, and the next videos follow in the same language. Uses the captions and Google Translate, so the captions are sent to Google. 	Каждая строка показывается под оригиналом, и следующие видео идут на том же языке. Используются субтитры и Google Переводчик, поэтому субтитры отправляются в Google. 
+With a free Gemini API key (Settings › AI), Gemini listens to the video instead.	С бесплатным ключом Gemini API (Настройки › ИИ) видео слушает Gemini.
+The language you pick plays on other videos too when they have it; the original otherwise.	Выбранный язык включается и в других видео, если он там есть; иначе — оригинал.
+{} min left	Осталось {} мин.
+{} minutes	{} мин.
+End of this video	Конец этого видео
+End of this chapter	Конец этой главы
+The sound fades out over the last 30 seconds. Shake the phone to add 10 minutes.	Звук затихает в последние 30 секунд. Встряхните телефон, чтобы добавить 10 минут.
+Fit: the whole picture	Вписать: всё изображение
+Fill: the edges cropped	Заполнить: края обрезаны
+📌 Pinned	📌 Закреплено
+Couldn't like it: {}	Не удалось поставить лайк: {}
+Unlike	Убрать лайк
+Like	Нравится
+  ♥ by the creator	  ♥ от автора
+  · Creator replied	  · Автор ответил
+Reply	Ответить
+Your comment	Ваш комментарий
+Delete your comment?	Удалить комментарий?
+It's gone from YouTube for good	Он будет удалён с YouTube навсегда
+Comment deleted	Комментарий удалён
+Couldn't delete it: {}	Не удалось удалить: {}
+Couldn't find that comment	Комментарий не найден
+Top	Популярные
+Newest	Новые
+Search the comments	Поиск по комментариям
+In the {} loaded so far; scroll for more	Среди загруженных ({}); прокрутите, чтобы найти ещё
+{} replies	Ответов: {}
+Replies	Ответы
+More replies	Ещё ответы
+No comments	Комментариев нет
+You	Вы
+just now	только что
+Sign in to comment	Войдите, чтобы комментировать
+Editing your comment	Изменение комментария
+Replying to {}	Ответ для {}
+Cancel editing	Отменить изменение
+Cancel reply	Отменить ответ
+Add a reply…	Введите ответ…
+Add a comment…	Введите комментарий…
+YouTube didn't offer editing this comment here	YouTube не дал изменить этот комментарий здесь
+Comment edited	Комментарий изменён
+Reply posted	Ответ опубликован
+Comment posted	Комментарий опубликован
+Couldn't {}: {}	Не удалось {}: {}
+Save comment	Сохранить
+Post reply	Ответить
+Post comment	Опубликовать
+Open player	Открыть плеер
+Saved file	Сохранённый файл
+Close player	Закрыть плеер
+The queue	Очередь
+This video	Это видео
++{} dB	+{} дБ
+Equalizer, boost, stable volume	Эквалайзер, усиление, стабильная громкость
+Play or pause	Пуск или пауза
+More actions	Другие действия
+Recommended	Рекомендации
+Nothing played yet	Пока ничего не воспроизводилось
+Loading…	Загрузка…
+Home	Главная
+Back and forward	Назад и вперёд
+Picture-in-picture	Картинка в картинке
+Lock (fullscreen)	Блокировка (полноэкранный режим)
+{} of {}	{} из {}
+YouTube signed you out. Sign in again.	YouTube завершил сеанс. Войдите снова.
+YouTube answered HTTP {}	YouTube ответил: HTTP {}
+YouTube didn't take it	YouTube не принял запрос
+Appearance	Внешний вид
+Player & sound	Плеер и звук
+Gestures & controls	Жесты и управление
+Feeds & content	Ленты и контент
+History & privacy	История и конфиденциальность
+Backup & import	Резервная копия и импорт
+Devices & sync	Устройства и синхронизация
+Advanced	Дополнительно
+Theme	Тема
+Your color	Ваш цвет
+Colors	Цвета
+Wallpaper colors	Цвета обоев
+Pick any color	Любой цвет
+From your wallpaper	Из обоев
+Your color, {}. Tap it to change.	Ваш цвет: {}. Нажмите, чтобы изменить.
+Tonal	Тональный
+Neutral	Нейтральный
+Vibrant	Яркий
+Expressive	Выразительный
+Rainbow	Радуга
+Fruit salad	Фруктовый салат
+Monochrome	Монохром
+True to the color	Точно по цвету
+Content	По контенту
+System	Как в системе
+Standard	Стандартный
+Medium	Средний
+High	Высокий
+Contrast	Контраст
+Fine-tune	Тонкая настройка
+Material mixes these into buttons, chips and backgrounds; Auto takes them from your color.	Material смешивает их в кнопки, чипы и фоны; «Авто» берёт их из вашего цвета.
+Secondary	Вторичный
+Tertiary	Третичный
+Saved themes	Сохранённые темы
+Keep these colors to come back to them, or share them as a code.	Сохраните эти цвета, чтобы вернуться к ним, или поделитесь ими в виде кода.
+Use {}	Использовать {}
+{} is on	Включено: {}
+My Atube colors, “{}”: {}	Мои цвета Atube, «{}»: {}
+Share {}	Поделиться: {}
+Delete {}	Удалить {}
+Name, or paste a code	Название или код
+{} imported and on	Импортировано и включено: {}
+Import	Импорт
+{} icon. The launcher can take a minute to show it.	Значок «{}». Лаунчер может показать его через минуту.
+App icon	Значок приложения
+{} icon	Значок «{}»
+Match my colors: {}	Под мои цвета: {}
+Hex code	HEX-код
+Hue	Оттенок
+Colorfulness	Насыщенность
+Lightness	Яркость
+Done	Готово
+Caption text	Текст субтитров
+Caption background	Фон субтитров
+Background opacity	Непрозрачность фона
+This is how captions look	Так выглядят субтитры
+Tabs	Вкладки
+Checkbox shows a tab; the circle picks where the app starts.	Флажок показывает вкладку; кружок выбирает, с какой открывается приложение.
+Move {} up	Переместить {} вверх
+Move {} down	Переместить {} вниз
+Muted words	Скрытые слова
+Videos with one of these in the title don't show in Home, Subscriptions or Up next.	Видео с этими словами в названии не показываются на Главной, в Подписках и в «Далее».
+Add a word	Добавить слово
+Add	Добавить
+“{}” isn't muted any more	«{}» больше не скрывается
+Remove {}	Удалить {}
+Muted channels	Скрытые каналы
+Unmute {}	Снова показывать {}
+Gemini API key	Ключ Gemini API
+For Ask Gemini (finding videos) and for translations where Gemini listens to the video. Free from Google AI Studio. 	Для «Спросить Gemini» (поиск видео) и переводов, где Gemini слушает видео. Бесплатно в Google AI Studio. 
+The key stays on this phone and isn't in backups; Gemini gets your messages and the links of the videos it listens to.	Ключ хранится на этом телефоне и не попадает в резервные копии; Gemini получает ваши сообщения и ссылки на видео, которые он слушает.
+Paste the key	Вставьте ключ
+Show	Показать
+Gemini key removed	Ключ Gemini удалён
+Gemini key saved	Ключ Gemini сохранён
+App lock	Блокировка приложения
+Atube opens with your fingerprint, face or screen lock. Playing in the background, PiP and the car stay unlocked.	Atube открывается по отпечатку, лицу или блокировке экрана. Фоновое воспроизведение, PiP и автомобиль не блокируются.
+Set a screen lock in the phone's settings first	Сначала установите блокировку экрана в настройках телефона
+Turn on the app lock	Включить блокировку
+New videos download by themselves on Wi-Fi	Новые видео скачиваются сами по Wi-Fi
+Turn on Auto-download on the page of a channel you follow. Checked every 3 hours, at most 10 videos at a time.	Включите автоскачивание на странице канала, на который вы подписаны. Проверка каждые 3 часа, не больше 10 видео за раз.
+Checked every 3 hours, at most 10 videos at a time. On some phones (Xiaomi) Atube's battery setting needs No restrictions.	Проверка каждые 3 часа, не больше 10 видео за раз. На некоторых телефонах (Xiaomi) для Atube нужно выбрать в настройках батареи «Нет ограничений».
+Stop auto-downloads from {}	Отключить автоскачивание с канала {}
+Ready, on this phone	Готово, на этом телефоне
+Checked when you first use AI	Проверяется при первом использовании ИИ
+Check	Проверить
+Sync with your other devices	Синхронизация с другими устройствами
+This phone and your monitor, or a TV: on the same Wi-Fi or the phone's hotspot	Этот телефон и монитор или телевизор: в одной сети Wi-Fi или через точку доступа телефона
+Last synced 	Синхронизировано 
+Not synced yet	Ещё не синхронизировано
+Sync now	Синхронизировать
+{} forgotten	Забыто: {}
+Remote for {}	Пульт для {}
+Install Atube {} on {}	Установить Atube {} на {}
+an older one	более старая
+It has {}	Там версия: {}
+Send sign-in to {}	Передать вход на {}
+Pair a new device	Подключить новое устройство
+Send sign-in	Передать вход
+This copies your Google sign-in to {}, and it's used there once someone there accepts. Google may sign both devices out if it notices.	Ваш вход в Google будет скопирован на {} и использован там один раз, когда его примут. Google может выйти из аккаунта на обоих устройствах, если заметит это.
+Does {} show this code?	На {} показан этот код?
+Code 	Код 
+Paired with {}	Сопряжено с {}
+Codes match	Коды совпадают
+They differ	Отличаются
+On the other device, open Settings › Devices & sync › Pair a new device too (open for {}:{}).	На другом устройстве тоже откройте Настройки › Устройства и синхронизация › Подключить новое устройство (открыто для {}:{}).
+Pairing ended. Close this and try again.	Сопряжение завершено. Закройте и повторите.
+Tap to pair	Нажмите для сопряжения
+Through the network's gateway	Через шлюз сети
+When this device is on the other one's hotspot	Когда это устройство подключено к точке доступа другого
+Checks every hour and tells you about new videos; signed in, YouTube's own notifications, replies too	Проверяет каждый час и сообщает о новых видео; при входе — также уведомления YouTube и ответы
+Alerts may come late	Уведомления могут опаздывать
+The battery saver holds back Atube's checks. On Xiaomi phones also turn on Autostart in the app's info.	Режим экономии батареи сдерживает проверки Atube. На телефонах Xiaomi также включите автозапуск в сведениях о приложении.
+Allow	Разрешить
+Backup saved	Резервная копия сохранена
+Couldn't save the backup: {}	Не удалось сохранить копию: {}
+Backup restored	Резервная копия восстановлена
+Couldn't restore: {}	Не удалось восстановить: {}
+Settings and data	Настройки и данные
+Settings, the subscriptions on this phone, watch progress, groups and feed rules, in one file. Your account's sign-in is never in it.	Настройки, подписки на этом телефоне, прогресс просмотра, группы и правила лент — в одном файле. Данные входа в аккаунт в него не попадают.
+Save a backup	Сохранить копию
+Restore	Восстановить
+Watch progress stays on this phone. Restoring a backup replaces it, and its subscriptions are added to yours.	Прогресс просмотра хранится на этом телефоне. Восстановление копии заменяет его, а подписки из неё добавляются к вашим.
+Google account	Аккаунт Google
+Style	Стиль
+Colors from the video	Цвета из видео
+The player takes its colors from the video's thumbnail	Плеер берёт цвета из значка видео
+Ambient glow	Фоновое свечение
+A soft light in the video's colors behind the player (dark themes)	Мягкий свет в цветах видео за плеером (тёмные темы)
+Reduce transparency	Меньше прозрачности
+Solid bars and sheets instead of frosted glass. Battery saver turns this on by itself.	Сплошные панели вместо матового стекла. В режиме экономии батареи включается сам.
+Layout	Макет
+Display size	Размер интерфейса
+Everything bigger or smaller: search, buttons, cards and text. Long car screens start at 115 %.	Всё крупнее или мельче: поиск, кнопки, карточки и текст. На длинных экранах в авто — от 115 %.
+Text size	Размер текста
+90 % is the default, a step smaller like YouTube's app. Captions follow it.	По умолчанию 90 % — на шаг меньше, как в приложении YouTube. Субтитры следуют за ним.
+Card size	Размер карточек
+Your size, set by pinching a feed	Ваш размер, задан щипком в ленте
+Automatic. Pinch a feed with two fingers for bigger or smaller cards.	Автоматически. Сведите или разведите два пальца в ленте, чтобы изменить размер карточек.
+Reset	Сбросить
+Grid	Сетка
+Cards in columns. Off shows a list of rows.	Карточки в столбцах. Если выключено — список строк.
+Compact	Компактно
+Smaller cards and thumbnails	Меньше карточки и значки
+Home screen	Главный экран
+Default quality	Качество по умолчанию
+Auto (up to 1080p)	Авто (до 1080p)
+On mobile data	По мобильной сети
+Same as Wi-Fi	Как по Wi-Fi
+Autoplay recommendations	Автовоспроизведение рекомендаций
+When a video ends and nothing is queued, play a recommended one. The queue and playlists always continue.	Когда видео закончилось и очередь пуста, включается рекомендованное. Очередь и плейлисты продолжаются всегда.
+When you leave the app	Когда вы выходите из приложения
+Keep playing audio	Продолжать воспроизводить звук
+Sound tools	Инструменты звука
+Your own caption style	Свой стиль субтитров
+Off follows the phone's caption settings	Если выключено — как в настройках субтитров телефона
+Caption size	Размер субтитров
+Size	Размер
+Caption colors	Цвета субтитров
+Caption edge	Края субтитров
+Edge	Края
+Outline	Обводка
+Shadow	Тень
+Gestures	Жесты
+gesture swipe tap 	жест свайп касание нажатие 
+Double-tap seeks	Перемотка двойным касанием
+{} seconds	{} сек.
+Two fingers: left is forward and right is back; with the tap on pause or play, a two-finger double-tap on a side jumps a chapter. 	Два пальца: слева — вперёд, справа — назад; если касание ставит на паузу или запускает видео, двойное касание двумя пальцами сбоку переходит к главе. 
+Always on the video: double-tap a side to seek, hold for 2× speed, slide sideways to scrub, pinch to fill the screen; in fullscreen, swipe down in the middle to leave. 	Всегда на видео: двойное касание сбоку — перемотка, удержание — скорость 2×, проведение вбок — поиск по видео, щипок — на весь экран; в полноэкранном режиме проведите вниз посередине, чтобы выйти. 
+Swipe the mini player down to close it. In feeds: swipe a video left to hide it or right to add it to the queue, pinch for bigger or smaller cards, and tap the tab again to go back to the top.	Смахните мини-плеер вниз, чтобы закрыть. В лентах: смахните видео влево, чтобы скрыть, или вправо, чтобы добавить в очередь; щипок меняет размер карточек, а повторное нажатие на вкладку возвращает наверх.
+Player buttons	Кнопки плеера
+The buttons on the video; minimize, play or pause and the player settings always show.	Кнопки на видео; свернуть, пуск/пауза и настройки плеера видны всегда.
+Skip sponsored segments	Пропуск спонсорских вставок
+Only a 4-character hash prefix of the video id is sent to sponsor.ajay.app	На sponsor.ajay.app отправляется только 4-символьный префикс хеша ID видео
+SponsorBlock categories	Категории SponsorBlock
+Feeds	Ленты
+Better titles (DeArrow)	Лучшие названия (DeArrow)
+Titles the community wrote instead of clickbait. Asked with the same 4-character hash prefix as SponsorBlock.	Названия от сообщества вместо кликбейта. Запрашиваются с тем же 4-символьным префиксом хеша, что и в SponsorBlock.
+DeArrow thumbnails	Значки DeArrow
+Community-picked frames instead of clickbait thumbnails. Loading them sends each video's id to dearrow-thumb.ajay.app.	Кадры, выбранные сообществом, вместо кликбейтных значков. При загрузке ID каждого видео отправляется на dearrow-thumb.ajay.app.
+Hide in all feeds	Скрыть во всех лентах
+Hide live streams	Скрыть трансляции
+In Home, Subscriptions, Up next and Notifications; search and channels still show them	На Главной, в Подписках, в «Далее» и в Уведомлениях; в поиске и на каналах они остаются
+Hide upcoming	Скрыть предстоящие
+Premieres and streams that haven't started	Премьеры и трансляции, которые ещё не начались
+Hide watched	Скрыть просмотренные
+Videos you've seen 90% of	Видео, просмотренные на 90 %
+Dim watched	Затемнять просмотренные
+Watched videos look faded wherever they show	Просмотренные видео везде выглядят бледнее
+Show dislikes	Показывать дизлайки
+Estimated counts from Return YouTube Dislike. Sends each video's id to returnyoutubedislikeapi.com.	Примерные числа от Return YouTube Dislike. ID каждого видео отправляется на returnyoutubedislikeapi.com.
+Hide Shorts	Скрыть Shorts
+In Home, Subscriptions, Up next and notifications. Search still shows them.	На Главной, в Подписках, в «Далее» и в уведомлениях. В поиске они остаются.
+Muted words and channels	Скрытые слова и каналы
+Length, live streams, premieres and watched videos in Subscriptions	Длительность, трансляции, премьеры и просмотренные видео в Подписках
+Open	Открыть
+Watch history	История просмотра
+Empty	Пусто
+{} videos, kept on this phone (Library › History)	Видео: {}, хранятся на этом телефоне (Библиотека › История)
+Watch time	Время просмотра
+Daily limit	Дневной лимит
+1 hour	1 час
+2 hours	2 часа
+3 hours	3 часа
+Take a break	Сделайте перерыв
+Remind me to take a break	Напоминать о перерыве
+Every 30 minutes	Каждые 30 минут
+Every hour	Каждый час
+Every 90 minutes	Каждые 90 минут
+Bedtime	Время сна
+Bedtime reminder	Напоминание о сне
+10 PM to 6 AM	С 22:00 до 6:00
+11 PM to 7 AM	С 23:00 до 7:00
+Midnight to 7 AM	С полуночи до 7:00
+Gentle: the limit and the break pause the video once, with a button to go on; bedtime only asks. Never while Android Auto or the car's screen is in use. Your time shows on the You tab.	Мягко: лимит и перерыв один раз ставят видео на паузу с кнопкой «Продолжить»; время сна только напоминает. Никогда при работе Android Auto или экрана автомобиля. Ваше время — на вкладке «Вы».
+Lock after	Блокировать через
+Lock again after	Снова блокировать через
+At once	Сразу
+1 minute	1 минуту
+5 minutes	5 минут
+15 minutes	15 минут
+Hidden videos	Скрытые видео
+None. Swipe a video left in a feed to hide it.	Нет. Смахните видео влево в ленте, чтобы скрыть его.
+{} swiped away	Скрыто: {}
+Show again	Показать снова
+Hidden videos show again	Скрытые видео снова видны
+Search history	История поиска
+None yet, kept on this phone	Пока пусто, хранится на этом телефоне
+{} searches, kept on this phone	Запросов: {}, хранятся на этом телефоне
+Search history cleared	История поиска очищена
+Cut sponsor segments	Вырезать спонсорские вставки
+sponsorblock remove cut sponsor downloads	sponsorblock удалить вырезать спонсор скачивание
+Downloads leave out the SponsorBlock parts that playback skips (Feeds & content). The video id's hash prefix goes to SponsorBlock.	Из скачанных видео убираются части SponsorBlock, которые пропускаются при просмотре (Ленты и контент). Префикс хеша ID видео отправляется в SponsorBlock.
+Wi-Fi only	Только Wi-Fi
+wifi mobile data metered downloads wait	wifi мобильные данные трафик скачивание ожидание
+Downloads wait for Wi-Fi. A phone's hotspot counts as mobile data.	Скачивание ждёт Wi-Fi. Точка доступа телефона считается мобильной сетью.
+Captions in videos	Субтитры в видео
+subtitles captions embed downloads	субтитры встроить скачивание
+Your language and English, inside the video file (made by people, else automatic)	Ваш язык и английский внутри файла видео (созданные людьми, иначе автоматические)
+Auto-downloads	Автоскачивание
+auto download new videos channels wifi offline	автоскачивание новые видео каналы wifi офлайн
+Auto-download quality	Качество автоскачивания
+auto download quality 720p 1080p audio	автоскачивание качество 720p 1080p аудио
+Up to 720p	До 720p
+Up to 1080p	До 1080p
+Audio only (M4A)	Только аудио (M4A)
+Only while charging	Только при зарядке
+auto download charging battery offline mix	автоскачивание зарядка батарея офлайн подборка
+Auto-downloads and the offline mix, besides Wi-Fi	Автоскачивание и офлайн-подборка, помимо Wi-Fi
+offline mix night wifi download for you travel flight	офлайн подборка ночь wifi скачивание для вас поездка полёт
+Each night on Wi-Fi: a few videos you'd likely watch, ready offline, gone once watched. Up to 2 GB.	Каждую ночь по Wi-Fi: несколько видео, которые вы, скорее всего, посмотрите, — доступны офлайн и удаляются после просмотра. До 2 ГБ.
+Offline mix size	Размер офлайн-подборки
+offline mix how many videos quality	офлайн подборка сколько видео качество
+How many	Сколько
+5 videos	5 видео
+10 videos	10 видео
+20 videos	20 видео
+Up to 480p	До 480p
+Build now	Собрать сейчас
+offline mix build now	офлайн подборка собрать сейчас
+Build the mix now	Собрать подборку сейчас
+Instead of tonight. It downloads on Wi-Fi.	Не дожидаясь ночи. Скачивается по Wi-Fi.
+Building the offline mix	Сборка офлайн-подборки
+Save to	Сохранять в
+folder where files sd card storage movies music download	папка файлы sd карта память фильмы музыка загрузки
+Save to: {}	Сохранять в: {}
+Also in the phone's Files, Gallery and music apps. Change it on the Downloads tab (Save to).	Также в Файлах, Галерее и музыкальных приложениях телефона. Изменить можно на вкладке «Скачанные» (Сохранять в).
+on-device ai aicore summary	ии на устройстве aicore краткое содержание
+Summaries, questions, chapters, comment digests and plain-words feed rules run on the phone (Android AICore), from the video's captions.	Краткие содержания, вопросы, главы, обзоры комментариев и правила лент простыми словами работают на телефоне (Android AICore), по субтитрам видео.
+key google ai studio translate ask	ключ google ai studio перевод спросить
+Order For you with Gemini Nano	Порядок «Для вас» с Gemini Nano
+for you recommendations home nano order	для вас рекомендации главная nano порядок
+Signed out, Home's For you is put in order on the phone from your recent videos. The Gemini API is never asked: your history stays here.	Без входа подборка «Для вас» на Главной упорядочивается на телефоне по вашим недавним видео. К Gemini API запросов нет: ваша история остаётся здесь.
+sync devices monitor phone pair watch history playlists	синхронизация устройства монитор телефон сопряжение история просмотра плейлисты
+This device's name	Имя этого устройства
+device name rename sync	имя устройства переименовать синхронизация
+Paired devices	Сопряжённые устройства
+paired devices forget sync now	сопряжённые устройства забыть синхронизировать
+Paired devices share watch history and resume points, the subscriptions and playlists kept on this phone, groups, feed rules, bells and watch time, on the same Wi-Fi or the phone's hotspot, with no server in between. Each device has its own key; pairing compares a code on both screens.	Сопряжённые устройства обмениваются историей просмотра и точками возобновления, подписками и плейлистами на этом телефоне, группами, правилами лент, колокольчиками и временем просмотра — в одной сети Wi-Fi или через точку доступа телефона, без сервера посередине. У каждого устройства свой ключ; при сопряжении код сверяется на обоих экранах.
+Import from another app	Импорт из другого приложения
+Subscriptions, playlists and watch history from NewPipe (its backup .zip or subscriptions .json), LibreTube (its backup .json), 	Подписки, плейлисты и история просмотра из NewPipe (его резервная копия .zip или подписки .json), LibreTube (его резервная копия .json), 
+FreeTube (its .db files) or Google Takeout (subscriptions.csv). Only what's new is added.	FreeTube (его файлы .db) или Google Takeout (subscriptions.csv). Добавляется только новое.
+Choose a file	Выбрать файл
+Stats for nerds and fine speed	Статистика и точная скорость
+expert advanced stats nerds codec bitrate speed slider	эксперт дополнительно статистика сисадмин кодек битрейт скорость ползунок
+In the player's settings: the stream's details, and a speed slider from 0.25× to 4×	В настройках плеера: данные потока и ползунок скорости от 0,25× до 4×
+Fine-tune colors	Тонкая настройка цветов
+expert advanced secondary tertiary neutral colors	эксперт дополнительно вторичный третичный нейтральный цвета
+backup player yt-dlp fallback playback error 403	резервный плеер yt-dlp запасной ошибка воспроизведения 403
+When a video won't load, yt-dlp (the downloads' engine) tries to find its streams. No quality menu, captions or chapters then.	Если видео не загружается, yt-dlp (движок скачивания) пытается найти его потоки. Тогда без меню качества, субтитров и глав.
+More SponsorBlock categories	Другие категории SponsorBlock
+expert advanced sponsorblock intro outro preview filler music hook	эксперт дополнительно sponsorblock вступление концовка анонс заполнитель музыка зацепка
+Download engine	Движок скачивания
+expert advanced engine yt-dlp update	эксперт дополнительно движок yt-dlp обновление
+yt-dlp starts with the first download and updates itself daily	yt-dlp загружается при первом скачивании и обновляется ежедневно
+Update now	Обновить
+Show tips again	Снова показывать подсказки
+expert advanced tips hints help	эксперт дополнительно подсказки советы справка
+No tips dismissed	Скрытых подсказок нет
+{} dismissed	Скрыто: {}
+Skip	Пропускать
+Mute	Без звука
+Size {} %	Размер {} %
+Text {} %	Текст {} %
+Auto quality	Автокачество
+{}p on mobile data	{}p по моб. сети
+stable volume	стабильная громкость
+What each swipe and tap does, and the player's buttons	Что делают свайпы и касания, кнопки плеера
+New-video alerts	Уведомления о новых видео
+SponsorBlock, DeArrow and muted words	SponsorBlock, DeArrow и скрытые слова
+Incognito is on	Режим инкогнито включён
+History, incognito, hidden videos and searches	История, инкогнито, скрытые видео и поиск
+Saved to 	Сохраняется в 
+{} auto-download channels	Каналов с автоскачиванием: {}
+sponsors cut	спонсоры вырезаются
+Gemini Nano ready	Gemini Nano готов
+API key saved	Ключ API сохранён
+No API key	Нет ключа API
+On · no devices paired yet	Вкл. · устройств пока нет
+Stats for nerds, fine-tune colors, the download engine, tips	Статистика, тонкая настройка цветов, движок скачивания, подсказки
+MAKE IT YOURS	ВСЁ ПОД ВАС
+Tune your viewing experience.	Настройте просмотр под себя.
+Search settings	Поиск настроек
+Free software (GPL-3.0). Built on NewPipeExtractor, yt-dlp, SponsorBlock, DeArrow and Return YouTube Dislike. Not affiliated with YouTube.	Свободное ПО (GPL-3.0). Основано на NewPipeExtractor, yt-dlp, SponsorBlock, DeArrow и Return YouTube Dislike. Не связано с YouTube.
+No setting matches “{}”.	Нет настроек по запросу «{}».
+in {}	в разделе «{}»
+The sound tools appear once a video has played.	Инструменты звука появятся после воспроизведения видео.
+Equalizer	Эквалайзер
+Volume boost	Усиление громкости
++3 dB	+3 дБ
++6 dB	+6 дБ
++10 dB	+10 дБ
+Stable volume	Стабильная громкость
+Evens out loud and quiet parts, and one video against the next	Выравнивает громкие и тихие части, а также одно видео относительно другого
+Sponsor	Спонсор
+Self-promotion	Самореклама
+Like/subscribe reminder	Напоминание о лайке/подписке
+Intro	Вступление
+Endcards	Концовка
+Preview/recap	Анонс/повтор
+Hook/greetings	Зацепка/приветствие
+Non-music part	Не музыка
+Tangents/jokes	Отступления/шутки
+Highlight	Главное
+Exclusive access	Эксклюзивный доступ
+Chapters from viewers	Главы от зрителей
+Couldn't update	Не удалось обновить
+That's not newer	Это не новее
+Built for {}, not this device	Собрано для {}, не для этого устройства
+Bad size	Неверный размер
+Too much to send at once	Слишком много для одной отправки
+Refused a message of {} bytes	Отклонено сообщение (байт: {})
+No certificate	Нет сертификата
+Not a paired device	Устройство не сопряжено
+Not paired	Не сопряжено
+Not a video	Не видео
+Unknown message	Неизвестное сообщение
+Atube isn't open on {}	Atube не открыт на {}
+Nothing is playing on {}	На {} ничего не воспроизводится
+Not a session	Не сеанс
+Allow Atube to install apps on {}, then send it again	Разрешите Atube устанавливать приложения на {}, затем отправьте снова
+It said no	Отказано
+Sending Atube {}…	Отправка Atube {}…
+Not found on this network	Не найдено в этой сети
+Sending {} %	Отправка: {} %
+Sent: confirm the update on {}	Отправлено: подтвердите обновление на {}
+Couldn't send it: {}	Не удалось отправить: {}
+The update stopped short	Обновление прервалось
+{} isn't on this network	{} нет в этой сети
+search on {}	искать на {}
+reach {}	связаться с {}
+Searching on {}	Поиск на {}
+Sign in first	Сначала войдите
+send it	отправить
+{} is asking to use it	{} просит использовать вход
+{}'s clock is {} min off: the newest changes may not win	Часы {} расходятся на {} мин.: новейшие изменения могут не сохраниться
+Synced 	Синхронизировано в 
+Couldn't sync: {}	Не удалось синхронизировать: {}
+Playing on {}	Воспроизводится на {}
+A video	Видео
+Synced	Синхронизировано
+Too many tries: wait a minute	Слишком много попыток: подождите минуту
+Pairing broke off	Сопряжение прервано
+Couldn't pair: {}	Не удалось выполнить сопряжение: {}
+No gateway on this network	В этой сети нет шлюза
+Not pairing	Сопряжение не идёт
+The other device's answer didn't match: try again	Ответ другого устройства не совпал: попробуйте снова
+The codes didn't match, so nothing was paired	Коды не совпали, сопряжение не выполнено
+unknown reason	неизвестная причина
+Couldn't install the update: {}	Не удалось установить обновление: {}
+Light	Светлая
+Dark	Тёмная
+Black	Чёрная
+Azure	Лазурный
+Indigo	Индиго
+Violet	Фиолетовый
+Pink	Розовый
+Red	Красный
+Orange	Оранжевый
+Amber	Янтарный
+Lime	Лайм
+Green	Зелёный
+Teal	Бирюзовый
+Cyan	Голубой
+Slate	Сланцевый
+Graphite	Графит
+Close sheet	Закрыть панель
+Couldn't load this	Не удалось загрузить
+Loading	Загрузка
+1 video	1 видео
+Dismiss tip	Скрыть подсказку
+Clear the search	Очистить поиск
+No app can open {}	Нет приложения, чтобы открыть {}
+Details	Подробнее
+Live chat	Чат
+Lyrics	Текст песни
+Transcript	Расшифровка
+Show the description	Показать описание
+  ·  …more	  ·  …ещё
+Try the backup player	Попробовать резервный плеер
+Open the channel	Открыть канал
+On	Вкл.
+Ask AI	Спросить ИИ
+Couldn't rate it: {}	Не удалось оценить: {}
+Liked	Понравилось
+Dislike	Не нравится
+Share link	Поделиться ссылкой
+Share at {}	Поделиться с {}
+Copy link	Копировать ссылку
+YouTube link	Ссылка YouTube
+Link copied	Ссылка скопирована
+Open the live chat	Открыть чат
+Live chat replay	Повтор чата
+What was said, as the video plays	Сообщения по ходу видео
+What's being said now	Что пишут сейчас
+Show on the video	Показывать на видео
+The line being sung, where captions go	Исполняемая строка — на месте субтитров
+No lyrics found	Текст не найден
+LRCLIB doesn't have this song, or its title doesn't say the artist.	В LRCLIB нет этой песни, или в её названии не указан исполнитель.
+Search the lyrics	Поиск по тексту
+Lyrics from LRCLIB	Текст из LRCLIB
+Description	Описание
+{} chapters	Глав: {}
+The video's words, to read and search	Текст видео для чтения и поиска
+Autoplay	Автовоспроизведение
+It won't play next	Не будет следующим
+Don't play this next	Не включать следующим
+Queue · {}	Очередь · {}
+Shuffle is on	Перемешивание включено
+Sleep timer is on	Таймер сна включён
+Queue	Очередь
+Save as a playlist	Сохранить как плейлист
+Clear the queue	Очистить очередь
+Queue cleared	Очередь очищена
+Drag to move	Перетащите
+Removed from the queue	Удалено из очереди
+Remove from the queue	Удалить из очереди
+No transcript	Нет расшифровки
+Search the transcript	Поиск по расшифровке
+Not found	Не найдено
+Nothing matches “{}”.	Ничего не найдено по запросу «{}».
+Play from here	Воспроизвести отсюда
+Nothing to continue	Нечего продолжить
+Videos you start show up here	Здесь появятся видео, которые вы начнёте
+Live	Трансляции
+This video's comments are turned off	Комментарии к этому видео отключены
+These comments can't be sorted	Эти комментарии нельзя сортировать
+Not interested	Не интересует
+Don't recommend channel	Не рекомендовать канал
+Got it. You won't see this video in your feeds	Понятно. Это видео больше не появится в ваших лентах
+Cut a part	Вырезать фрагмент
+Download only the piece you choose	Скачать только выбранный отрезок
+Start	Начало
+End	Конец
+Cutting…	Вырезаем…
+Length {}, may start a moment early. Choose a quality:	Длина {}, может начаться чуть раньше. Выберите качество:
+Set start	Начало здесь
+Set end	Конец здесь
+Preview isn't available	Предпросмотр недоступен
+Gemini didn't choose in time, so here's what YouTube found:	Gemini не успел выбрать, вот что нашёл YouTube:
+Gemini is taking too long	Gemini отвечает слишком долго
+Gemini model	Модель Gemini
+Couldn't read Google's list of models	Не удалось получить список моделей Google
+If it's busy or too slow, another one answers	Если она занята или отвечает медленно, ответит другая
+{} didn't answer, so {} did.	{} не ответила, поэтому ответила {}.
+✓ Auto	✓ Авто

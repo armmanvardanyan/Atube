@@ -1,0 +1,57 @@
+# xcodegen generate → Atube.xcodeproj (generated; don't edit it by hand)
+name: Atube
+options:
+  bundleIdPrefix: com.atube
+  deploymentTarget: { iOS: "26.0" }
+  createIntermediateGroups: true
+packages:
+  AtubeCore: { path: AtubeCore }
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGNING_ALLOWED: "NO"   # an unsigned .ipa: SideStore signs it with the installer's Apple ID
+targets:
+  Atube:
+    type: application
+    platform: iOS
+    sources:
+      - App/Sources
+      - path: App/Resources
+      # Android's own catalogs: one source for ru/hy
+      - path: ../app/src/main/assets/i18n
+        buildPhase: resources
+    dependencies:
+      - package: AtubeCore
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Atube
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UIBackgroundModes: [audio, fetch, processing]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIFileSharingEnabled: true          # downloads show in Files › Atube
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+        NSFaceIDUsageDescription: Unlock Atube.
+        NSMicrophoneUsageDescription: Search by voice.
+        NSSpeechRecognitionUsageDescription: Search by voice.
+        NSLocalNetworkUsageDescription: Sync with your other Atube devices on this network.
+        NSBonjourServices: [_atube._tcp]
+        BGTaskSchedulerPermittedIdentifiers: [com.atube.refresh]
+        CFBundleURLTypes:
+          - CFBundleURLName: com.atube
+            CFBundleURLSchemes: [atube]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.atube
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: "NO"

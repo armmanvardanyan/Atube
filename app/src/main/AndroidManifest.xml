@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Android TV too: a remote instead of a touchscreen (Tv in Ui.kt) -->
+    <uses-feature android:name="android.software.leanback" android:required="false" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Sync with paired devices on the same network (Android 17 asks the user) -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <!-- An update sent from the user's own paired phone; the system asks them to confirm -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- Data saver: whether the network is metered (mobile data) -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <!-- Sound tools (equalizer, boost, stable volume): only the global session needs it on AOSP, but some phones ask for it -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <!-- App lock: the fingerprint or face prompt -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <!-- A short buzz when a shake adds time to the sleep timer -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- Voice search: whether the phone has a speech recognizer to open -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+        </intent>
+    </queries>
+
+    <!-- allowBackup: the signed-in session must never leave the phone. appCategory: Android Auto opens only games as parked
+         apps for now (CarScreenActivity); games are parked-only on Android Automotive too, like video apps. -->
+    <application
+        android:name=".App"
+        android:label="Atube"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@style/Theme.Atube"
+        android:enableOnBackInvokedCallback="true"
+        android:allowBackup="false"
+        android:appCategory="game">
+
+        <uses-library android:name="android.car" android:required="false" />
+
+        <!-- The launcher entries are the aliases below, so the icon's color can change -->
+        <activity
+            android:name=".Main"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:supportsPictureInPicture="true"
+            android:resizeableActivity="true"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+            <!-- YouTube links: Android 12+ opens them here only after "Open supported links" is turned on in the app's settings. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:scheme="http" />
+                <data android:host="www.youtube.com" />
+                <data android:host="youtube.com" />
+                <data android:host="m.youtube.com" />
+                <data android:pathPrefix="/watch" />
+                <data android:pathPrefix="/shorts/" />
+                <data android:pathPrefix="/playlist" />
+                <data android:pathPrefix="/channel/" />
+                <data android:pathPrefix="/@" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:scheme="http" />
+                <data android:host="youtu.be" />
+            </intent-filter>
+        </activity>
+
+        <!-- The launcher icon, one alias per color (Settings › Appearance › App icon; AppIcon). Azure keeps the activity's
+             name from before 0.8, so icons and pinned shortcuts placed then keep working. -->
+        <!-- The TV home screen's row: always on (AppIcon only switches the phone launcher's aliases) -->
+        <activity-alias
+            android:name=".Tv"
+            android:targetActivity=".Main"
+            android:banner="@drawable/tv_banner"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivity"
+            android:targetActivity=".Main"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Long-press the launcher icon: Search and Downloads (plus "Continue", added at run time) -->
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".IconViolet"
+            android:targetActivity=".Main"
+            android:exported="true"
+            android:enabled="false"
+            android:icon="@mipmap/ic_launcher_violet">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Long-press the launcher icon: Search and Downloads (plus "Continue", added at run time) -->
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".IconRed"
+            android:targetActivity=".Main"
+            android:exported="true"
+            android:enabled="false"
+            android:icon="@mipmap/ic_launcher_red">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Long-press the launcher icon: Search and Downloads (plus "Continue", added at run time) -->
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".IconOrange"
+            android:targetActivity=".Main"
+            android:exported="true"
+            android:enabled="false"
+            android:icon="@mipmap/ic_launcher_orange">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Long-press the launcher icon: Search and Downloads (plus "Continue", added at run time) -->
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".IconGreen"
+            android:targetActivity=".Main"
+            android:exported="true"
+            android:enabled="false"
+            android:icon="@mipmap/ic_launcher_green">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Long-press the launcher icon: Search and Downloads (plus "Continue", added at run time) -->
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+        <activity-alias
+            android:name=".IconGraphite"
+            android:targetActivity=".Main"
+            android:exported="true"
+            android:enabled="false"
+            android:icon="@mipmap/ic_launcher_graphite">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Long-press the launcher icon: Search and Downloads (plus "Continue", added at run time) -->
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity-alias>
+
+        <!-- The video on the car's screen while parked (Android Auto, phones on Android 15+); Android Auto closes it when the car moves -->
+        <activity
+            android:name=".CarScreenActivity"
+            android:label="Atube video"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.atube.car"
+            android:excludeFromRecents="true"
+            android:resizeableActivity="true"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|density|keyboard|keyboardHidden|navigation|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.CAR_LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Lists Atube among the car's media apps (sideloaded apps also need "Unknown sources" in Android Auto's developer settings) -->
+        <meta-data android:name="com.google.android.gms.car.application" android:resource="@xml/automotive_app_desc" />
+
+        <service
+            android:name=".PlayerService"
+            android:exported="true"
+            android:foregroundServiceType="mediaPlayback">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaLibraryService" />
+                <!-- Android Auto and Android Automotive browse media apps through this one -->
+                <action android:name="android.media.browse.MediaBrowserService" />
+            </intent-filter>
+            <!-- Android Automotive skips this service for apps with their own launcher screen unless it is opted in here -->
+            <meta-data android:name="androidx.car.app.launchable" android:value="true" />
+        </service>
+
+        <!-- Media buttons and Android's media controls can restart the last video after a reboot (onPlaybackResumption) -->
+        <receiver android:name="androidx.media3.session.MediaButtonReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+            </intent-filter>
+        </receiver>
+
+        <!-- The home-screen widget: Continue watching and Search (Widget.kt) -->
+        <receiver android:name=".ContinueWidget" android:exported="false" android:label="@string/widget_title">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_continue" />
+        </receiver>
+
+        <!-- Pause and Cancel on the download notification -->
+        <receiver android:name=".DownloadActions" android:exported="false" />
+        <receiver android:name=".Installed" android:exported="false" />
+
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:foregroundServiceType="dataSync"
+            tools:node="merge" />
+    </application>
+</manifest>

@@ -1,0 +1,10 @@
+HSPLcom/atube/**->**(**)**
+Lcom/atube/**;
+HSPLandroidx/compose/**->**(**)**
+Landroidx/compose/**;
+HSPLandroidx/media3/**->**(**)**
+HSPLorg/schabi/newpipe/extractor/**->**(**)**
+HSPLokhttp3/**->**(**)**
+HSPLcoil3/**->**(**)**
+HSPLdev/chrisbanes/haze/**->**(**)**
+HSPLcom/fasterxml/jackson/**->**(**)**

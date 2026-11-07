@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_search">Поиск</string>
+    <string name="shortcut_downloads">Скачанные</string>
+    <string name="widget_title">Продолжить просмотр</string>
+    <string name="widget_description">Видео, которое вы смотрели, и поиск</string>
+</resources>

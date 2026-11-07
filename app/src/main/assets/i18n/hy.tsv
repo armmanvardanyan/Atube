@@ -1,0 +1,1136 @@
+hide premieres	թաքցնել պրեմիերաները
+hide watched	թաքցնել դիտվածները
+Hide titles with 	Թաքցնել վերնագրերը, որոնցում կա 
+only {}–{} min	միայն {}–{} րոպե
+only over {} min	միայն {} րոպեից երկար
+only under {} min	միայն {} րոպեից կարճ
+hide live streams	թաքցնել ուղիղ եթերները
+Nothing to change	Փոխելու բան չկա
+Checking Gemini Nano…	Gemini Nano-ի ստուգում…
+Gemini Nano needs a one-time download. It's large, so use Wi-Fi.	Gemini Nano-ն պետք է մեկ անգամ ներբեռնել։ Այն մեծ է, օգտագործեք Wi-Fi։
+Gemini Nano isn't available on this phone yet. Update Android AICore in the Play Store.	Gemini Nano-ն այս հեռախոսում դեռ հասանելի չէ։ Թարմացրեք Android AICore-ը Play Store-ում։
+Downloading Gemini Nano…	Gemini Nano-ի ներբեռնում…
+Downloading Gemini Nano: {}% of {} MB	Gemini Nano-ի ներբեռնում՝ {}%, ընդհանուրը {} ՄԲ
+Gemini Nano is busy. Try again in a minute.	Gemini Nano-ն զբաղված է։ Փորձեք մեկ րոպեից։
+Gemini Nano only works while Atube is on screen.	Gemini Nano-ն աշխատում է միայն, երբ Atube-ը էկրանին է։
+Android's limit for Gemini Nano is used up for now. Try again later.	Gemini Nano-ի համար Android-ի սահմանաչափն առայժմ սպառվել է։ Փորձեք ավելի ուշ։
+Not enough free space to download Gemini Nano.	Gemini Nano-ն ներբեռնելու համար բավարար ազատ տեղ չկա։
+Update Android AICore in the Play Store, then try again.	Թարմացրեք Android AICore-ը Play Store-ում, ապա կրկին փորձեք։
+Gemini Nano isn't available on this phone.	Gemini Nano-ն այս հեռախոսում հասանելի չէ։
+That was too long for Gemini Nano.	Սա չափազանց երկար էր Gemini Nano-ի համար։
+This video has no captions to read.	Այս տեսանյութը կարդալու ենթագրեր չունի։
+Captions: HTTP {}	Ենթագրեր՝ HTTP {}
+This video's captions are empty.	Այս տեսանյութի ենթագրերը դատարկ են։
+Reading part {} of {}…	Կարդացվում է մաս {}/{}…
+Putting it together…	Ամփոփում…
+Gemini Nano didn't find separate topics in this video.	Gemini Nano-ն այս տեսանյութում առանձին թեմաներ չգտավ։
+No comments to read.	Կարդալու մեկնաբանություններ չկան։
+No Gemini model to use	Gemini-ի մոդել չկա
+Gemini's free limit is used up for now	Gemini-ի անվճար սահմանաչափն առայժմ սպառվել է
+Gemini is busy right now, try again in a minute	Gemini-ն հիմա զբաղված է, փորձեք մեկ րոպեից
+API key not valid	API բանալին անվավեր է
+The Gemini API key isn't valid	Gemini-ի API բանալին անվավեր է
+Gemini answered HTTP {}	Gemini-ն պատասխանեց HTTP {}
+Translate: HTTP {}	Թարգմանություն՝ HTTP {}
+Gemini: {}. Using the captions and Google Translate instead.	Gemini՝ {}։ Փոխարենը օգտագործվում են ենթագրերը և Google Translate-ը։
+Gemini is listening…	Gemini-ն լսում է…
+Gemini heard nothing to translate	Gemini-ն թարգմանելու ոչինչ չլսեց
+Translating to {}…	Թարգմանություն՝ {}…
+Gemini Nano, on this phone. It reads the video's captions here; what it reads and writes isn't sent anywhere.	Gemini Nano՝ այս հեռախոսում։ Այն կարդում է տեսանյութի ենթագրերը հենց այստեղ. ինչ կարդում և գրում է, ոչ մի տեղ չի ուղարկվում։
+Download Gemini Nano	Ներբեռնել Gemini Nano-ն
+Summary	Ամփոփում
+Reading the captions…	Ենթագրերը կարդացվում են…
+Summarize	Ամփոփել
+Ask this video	Հարցրեք տեսանյութին
+Looking for the answer…	Պատասխանի որոնում…
+What did they say about…?	Ի՞նչ ասացին … մասին
+Ask	Հարցնել
+Chapters	Գլուխներ
+Made {} chapters; they're on the seek bar.	Ստեղծվեց {} գլուխ՝ առաջընթացի գոտում։
+This video already has chapters.	Այս տեսանյութն արդեն գլուխներ ունի։
+Finding the topics…	Թեմաների որոնում…
+Make chapters	Ստեղծել գլուխներ
+Comments	Մեկնաբանություններ
+Reading the comments…	Մեկնաբանությունները կարդացվում են…
+Summarize comments	Ամփոփել մեկնաբանությունները
+Downloads	Ներբեռնումներ
+New videos	Նոր տեսանյութեր
+not available in your country	հասանելի չէ ձեր երկրում
+{} views	{} դիտում
+Stop selecting	Ավարտել ընտրությունը
+Tap videos to pick them	Հպեք տեսանյութերին՝ ընտրելու համար
+{} selected	Ընտրված է՝ {}
+Select all	Ընտրել բոլորը
+Add to queue	Ավելացնել հերթին
+{} added to the queue	Հերթին ավելացվեց՝ {}
+Undo	Հետարկել
+Save	Պահել
+Download	Ներբեռնել
+Watched	Դիտված
+{} marked as watched	Նշվեց որպես դիտված՝ {}
+Hide	Թաքցնել
+{} hidden	Թաքցվեց՝ {}
+Download {}	Ներբեռնել {}
+{} and {} more	{} և ևս {}
+Added to Downloads	Ավելացվեց ներբեռնումներին
+Video hidden	Տեսանյութը թաքցվեց
+Plays next	Կնվագարկվի հաջորդը
+Play next	Նվագարկել հաջորդը
+Play as audio	Նվագարկել որպես աուդիո
+Play on {}	Նվագարկել {} սարքում
+Save to playlist	Պահել երգացանկում
+Share	Կիսվել
+Go to channel	Անցնել ալիքին
+Cancel reminder	Չեղարկել հիշեցումը
+Reminder cancelled	Հիշեցումը չեղարկվեց
+Remind me	Հիշեցնել
+YouTube didn't say when it starts	YouTube-ը չի նշել, թե երբ է սկսվում
+You'll get a notification when it starts	Ծանուցում կստանաք, երբ սկսվի
+Mark as unwatched	Նշել որպես չդիտված
+Mark as watched	Նշել որպես դիտված
+Marked as unwatched	Նշվեց որպես չդիտված
+Marked as watched	Նշվեց որպես դիտված
+Removed from {}	Հեռացվեց ցանկից՝ {}
+Don't show this channel	Չցուցադրել այս ալիքը
+This channel	Այս ալիքը
+{} won't show in your feeds	{} ալիքն այլևս չի երևա ձեր հոսքերում
+Select	Ընտրել
+Unsubscribed from {}	Բաժանորդագրությունը չեղարկվեց՝ {}
+Retry	Կրկին փորձել
+Unsubscribe	Չեղարկել բաժանորդագրությունը
+Subscribe	Բաժանորդագրվել
+Show this channel again	Կրկին ցուցադրել այս ալիքը
+{} shows in your feeds again	{} ալիքը կրկին երևում է ձեր հոսքերում
+Getting the list…	Ցանկը բեռնվում է…
+Nothing to download	Ներբեռնելու բան չկա
+This playlist is empty	Այս երգացանկը դատարկ է
+Play all	Նվագարկել բոլորը
+Shuffle	Խառը
+{} videos play next	{} տեսանյութ կնվագարկվի հաջորդը
+Download all	Ներբեռնել բոլորը
+✓ Remove videos once watched	✓ Հեռացնել դիտվածները
+Remove videos once watched	Հեռացնել դիտվածները
+{} keeps watched videos	{} ցանկում դիտվածները մնում են
+Watched videos leave {}	Դիտվածները հեռանում են {} ցանկից
+Delete playlist	Ջնջել երգացանկը
+{} deleted	Ջնջվեց՝ {}
+Save the looped part	Պահել կրկնվող հատվածը
+{}–{}, best quality	{}–{}, լավագույն որակ
+Subscriptions filters	Բաժանորդագրությունների զտիչներ
+Length	Տևողություն
+Any	Ցանկացած
+Under 4 min	4 րոպեից կարճ
+4–20 min	4–20 րոպե
+Over 20 min	20 րոպեից երկար
+Clear	Մաքրել
+Live, upcoming and watched videos	Ուղիղ, սպասվող և դիտված տեսանյութեր
+Hidden from every feed or not: Settings › Feeds & content	Թաքցնել բոլոր հոսքերից, թե ոչ՝ Կարգավորումներ › Հոսքեր և բովանդակություն
+A length filter reads each channel's Videos tab instead of its feed, so updating takes longer.	Տևողության զտիչը կարդում է յուրաքանչյուր ալիքի «Տեսանյութեր» ներդիրը, ոչ թե հոսքը, ուստի թարմացումն ավելի երկար է տևում։
+Describe what to hide (AI)	Նկարագրեք, թե ինչ թաքցնել (AI)
+no reaction videos or anything over 30 minutes	առանց ռեակցիա-տեսանյութերի և 30 րոպեից երկար ոչինչ
+Turn into rules	Դարձնել կանոններ
+Apply	Կիրառել
+Cancel	Չեղարկել
+New group	Նոր խումբ
+Edit group	Փոխել խումբը
+Name	Անուն
+Subscribe to some channels first.	Նախ բաժանորդագրվեք որոշ ալիքների։
+Delete	Ջնջել
+Save {}	Պահել {}
+Save to a playlist	Պահել երգացանկում
+On this phone	Այս հեռախոսում
+Saved to {}	Պահվեց՝ {}
+New playlist	Նոր երգացանկ
+Create	Ստեղծել
+Your YouTube account	Ձեր YouTube հաշիվը
+Couldn't load them: {}	Չհաջողվեց բեռնել՝ {}
+Couldn't change {}: {}	Չհաջողվեց փոխել {}՝ {}
+LIVE	ՈՒՂԻՂ
+Starts 	Սկսվում է 
+Upcoming	Սպասվող
+Downloaded	Ներբեռնված
+Selected	Ընտրված
+Not selected	Ընտրված չէ
+Open {}	Բացել {}
+{} subscribers	{} բաժանորդ
+Playlist	Երգացանկ
+Added to the queue	Ավելացվեց հերթին
+Nothing here	Այստեղ ոչինչ չկա
+You're all caught up	Դուք ամեն ինչ դիտել եք
+Older videos below	Ավելի հին տեսանյութերը՝ ներքևում
+New since your last visit	Նոր՝ վերջին այցից ի վեր
+Refresh	Թարմացնել
+Couldn't update: {}	Չհաջողվեց թարմացնել՝ {}
+Subscribed	Բաժանորդագրված
+All	Բոլորը
+Import subscriptions	Ներմուծել բաժանորդագրություններ
+From Google Takeout, NewPipe, LibreTube or FreeTube	Google Takeout-ից, NewPipe-ից, LibreTube-ից կամ FreeTube-ից
+No subscriptions yet	Բաժանորդագրություններ դեռ չկան
+Subscribe on a channel's page.	Բաժանորդագրվեք ալիքի էջում։
+Continue watching	Շարունակել դիտումը
+Remove from Continue watching	Հեռացնել «Շարունակել դիտումը»-ից
+Removed	Հեռացվեց
+{} left	մնաց {}
+Welcome to Atube	Բարի գալուստ Atube
+No ads, no account needed. Bring your subscriptions and Home fills with their new videos.	Առանց գովազդի, առանց հաշվի։ Բերեք ձեր բաժանորդագրությունները, և Գլխավորը կլցվի դրանց նոր տեսանյութերով։
+Sign in	Մուտք գործել
+Not now	Ոչ հիմա
+No recommendations yet	Առաջարկներ դեռ չկան
+Picked for you	Ընտրված ձեզ համար
+Latest from your channels	Վերջինները ձեր ալիքներից
+For you	Ձեզ համար
+For you is made on this phone from what you watch, without an account.	«Ձեզ համար»-ը կազմվում է այս հեռախոսում՝ ըստ ձեր դիտածի, առանց հաշվի։
+Sign in for your own recommendations. Until then, Home shows the newest videos of the channels you follow on this phone.	Մուտք գործեք՝ ձեր առաջարկները ստանալու համար։ Մինչ այդ Գլխավորը ցույց է տալիս այս հեռախոսում ձեր հետևած ալիքների նորագույն տեսանյութերը։
+Nothing on Home yet	Գլխավորում դեռ ոչինչ չկա
+Search for something to watch, or follow channels and their new videos show here.	Որոնեք դիտելու բան կամ հետևեք ալիքների, և դրանց նոր տեսանյութերը կհայտնվեն այստեղ։
+Search	Որոնել
+Edit	Փոխել
+Filters (on)	Զտիչներ (միացված)
+Filters	Զտիչներ
+No new videos	Նոր տեսանյութեր չկան
+FOLLOWING	ՀԵՏԵՎՈՒՄ ԵՔ
+Your channels, together.	Ձեր ալիքները՝ միասին։
+The latest uploads from the creators you follow.	Վերջին վերբեռնումները ձեր հետևած հեղինակներից։
+Swipe a video right to add it to the queue, or left to hide it.	Սահեցրեք տեսանյութն աջ՝ հերթին ավելացնելու, կամ ձախ՝ թաքցնելու համար։
+Subscribe on a channel's page, or bring them from Google Takeout, NewPipe, LibreTube or FreeTube.	Բաժանորդագրվեք ալիքի էջում կամ բերեք դրանք Google Takeout-ից, NewPipe-ից, LibreTube-ից կամ FreeTube-ից։
+Updating {}	Թարմացվում է՝ {}
+Search YouTube	Որոնել YouTube-ում
+Videos, channels and playlists	Տեսանյութեր, ալիքներ և երգացանկեր
+No results for “{}”	«{}» հարցման արդյունքներ չկան
+Clear filters	Մաքրել զտիչները
+More	Ավելին
+{} · on this phone	{} · այս հեռախոսում
+A channel you follow	Ալիք, որին հետևում եք
+On YouTube	YouTube-ում
+Type	Տեսակ
+Videos	Տեսանյութեր
+Channels	Ալիքներ
+Playlists	Երգացանկեր
+Upload date	Վերբեռնման ամսաթիվ
+Any time	Ցանկացած ժամանակ
+Last hour	Վերջին ժամ
+Today	Այսօր
+This week	Այս շաբաթ
+This month	Այս ամիս
+This year	Այս տարի
+Any length	Ցանկացած տևողություն
+Under 3 minutes	3 րոպեից կարճ
+3 to 20 minutes	3–20 րոպե
+Over 20 minutes	20 րոպեից երկար
+Order	Դասավորում
+Relevance	Համապատասխանություն
+Popularity	Հանրաճանաչություն
+is live	ուղիղ եթերում է
+A channel	Ալիք
+New	Նոր
+New videos from the channels you subscribe to on this phone. Sign in for your account's notifications.	Նոր տեսանյութեր այն ալիքներից, որոնց բաժանորդագրված եք այս հեռախոսում։ Մուտք գործեք՝ ձեր հաշվի ծանուցումների համար։
+No notifications yet	Ծանուցումներ դեռ չկան
+Subscribe to channels to see their new videos here	Բաժանորդագրվեք ալիքների՝ դրանց նոր տեսանյութերն այստեղ տեսնելու համար
+Nothing here yet	Այստեղ դեռ ոչինչ չկա
+No videos match	Համապատասխան տեսանյութեր չկան
+Posts	Գրառումներ
+No posts	Գրառումներ չկան
+About	Մասին
+No videos	Տեսանյութեր չկան
+This channel's videos can't be played as a list	Այս ալիքի տեսանյութերը չեն կարող նվագարկվել որպես ցանկ
+No videos to play	Նվագարկելու տեսանյութեր չկան
+Search {}	Որոնել՝ {}
+Download the newest…	Ներբեռնել վերջինները…
+Download the newest from {}	Ներբեռնել {} ալիքի վերջինները
+{} videos	{} տեսանյութ
+{}: newest {}	{}՝ վերջին {}
+Stop searching	Ավարտել որոնումը
+New-video alerts are on (every 3 hours)	Նոր տեսանյութերի ծանուցումները միացված են (3 ժամը մեկ)
+live streams and premieres	ուղիղ եթերներ և պրեմիերաներ
+Notifications from {}	Ծանուցումներ {} ալիքից
+New-video alerts are off	Նոր տեսանյութերի ծանուցումներն անջատված են
+Live streams and premieres	Ուղիղ եթերներ և պրեմիերաներ
+None	Ոչ մեկը
+Notifications from {}: {}	Ծանուցումներ {} ալիքից՝ {}
+{} likes	{} հավանում
+Links	Հղումներ
+More info	Մանրամասներ
+No more auto-downloads from {}	Այլևս ավտոներբեռնում չկա {} ալիքից
+New videos from {} will download on Wi-Fi	{} ալիքի նոր տեսանյութերը կներբեռնվեն Wi-Fi-ով
+Auto-download	Ավտոներբեռնում
+Nothing is playing	Ոչինչ չի նվագարկվում
+Pick a video in Atube's media screen or on your phone.	Ընտրեք տեսանյութ Atube-ի մեդիա էկրանին կամ հեռախոսում։
+Continue: {}	Շարունակել՝ {}
+Previous video	Նախորդ տեսանյութ
+Back 10 seconds	10 վայրկյան հետ
+Pause	Դադար
+Play	Նվագարկել
+Forward 10 seconds	10 վայրկյան առաջ
+Next video	Հաջորդ տեսանյութ
+Could you say a little more about what you'd like to watch?	Կարո՞ղ եք մի փոքր ավելին ասել, թե ինչ կցանկանայիք դիտել։
+Thinking…	Մտածում է…
+Searching: {}	Որոնում՝ {}
+Nothing came up for {}. Try describing it differently.	{} հարցմամբ ոչինչ չգտնվեց։ Փորձեք այլ կերպ նկարագրել։
+Choosing the best ones…	Ընտրվում են լավագույնները…
+Gemini didn't pick anything. Try asking differently.	Gemini-ն ոչինչ չընտրեց։ Փորձեք այլ կերպ հարցնել։
+A 10-minute explainer on black holes, not too technical	10 րոպեանոց բացատրություն սև խոռոչների մասին, ոչ շատ տեխնիկական
+Relaxing piano music for studying, at least an hour	Հանգստացնող դաշնամուրային երաժշտություն սովորելու համար, առնվազն մեկ ժամ
+Honest reviews of the Xiaomi 15 camera	Xiaomi 15-ի տեսախցիկի անկեղծ ակնարկներ
+Easy Armenian dinner recipes	Ընթրիքի հեշտ հայկական բաղադրատոմսեր
+Ask Gemini	Հարցնել Gemini-ին
+Describe a video in your own words, and Gemini searches YouTube and picks what fits. It needs a free Gemini API key 	Նկարագրեք տեսանյութը ձեր բառերով, և Gemini-ն կորոնի YouTube-ում ու կընտրի համապատասխանը։ Անհրաժեշտ է Gemini-ի անվճար API բանալի 
+from Google AI Studio: get one, then paste it in Settings › AI.	Google AI Studio-ից. ստացեք այն, ապա տեղադրեք Կարգավորումներ › AI բաժնում։
+Get a free key	Ստանալ անվճար բանալի
+Settings	Կարգավորումներ
+Describe what you'd like to watch. Gemini turns it into YouTube searches and picks the videos that fit.	Նկարագրեք, թե ինչ կցանկանայիք դիտել։ Gemini-ն այն կդարձնի YouTube որոնումներ և կընտրի համապատասխան տեսանյութերը։
+Your messages go to Google's Gemini; the searches run in Atube.	Ձեր հաղորդագրություններն ուղարկվում են Google-ի Gemini-ին, իսկ որոնումները կատարվում են Atube-ում։
+Try again	Կրկին փորձել
+Describe the video you want	Նկարագրեք ցանկալի տեսանյութը
+Send	Ուղարկել
+History	Պատմություն
+YOUR DAILY PLAYLIST	ՁԵՐ ՕՐՎԱ ԵՐԳԱՑԱՆԿԸ
+Find your next favorite.	Գտեք ձեր հաջորդ սիրելին։
+Fresh discoveries. Familiar channels. Your own pace.	Նոր բացահայտումներ։ Ծանոթ ալիքներ։ Ձեր տեմպով։
+Search videos, music and channels	Որոնել տեսանյութեր, երաժշտություն և ալիքներ
+Best variable bitrate, about 245 kbps	Լավագույն փոփոխական բիթրեյթ, մոտ 245 kbps
+Constant bitrate, for older players	Հաստատուն բիթրեյթ՝ հին նվագարկիչների համար
+Original AAC, not re-encoded	Բնօրինակ AAC, առանց վերակոդավորման
+Original and best quality, not re-encoded	Բնօրինակ և լավագույն որակ, առանց վերակոդավորման
+Best {}	Լավագույն {}
+Best	Լավագույնը
+Up to {}p	Մինչև {}p
+Unknown error	Անհայտ սխալ
+Preparing engine…	Շարժիչի նախապատրաստում…
+Updating yt-dlp…	yt-dlp-ի թարմացում…
+Queued	Հերթում
+Starting…	Սկսվում է…
+Nothing was downloaded	Ոչինչ չներբեռնվեց
+ · {} left	 · մնաց {}
+Failed	Ձախողվեց
+Saved {} of {} to Download/Atube	Պահվեց {}-ը {}-ից Download/Atube-ում
+Saved to Download/Atube	Պահվեց Download/Atube-ում
+Phone	Հեռախոս
+SD card	SD քարտ
+Offline mix	Անցանց միքս
+MediaStore insert failed	MediaStore-ում գրանցումը ձախողվեց
+Music	Երաժշտություն
+Clips	Հատվածներ
+Mix	Միքս
+READY WHEN YOU ARE	ՄԻՇՏ ՁԵՌՔԻ ՏԱԿ
+Your videos and music, even without a connection.	Ձեր տեսանյութերն ու երաժշտությունը՝ նույնիսկ առանց կապի։
+Downloading	Ներբեռնվում է
+Saved	Պահված
+Nothing saved yet	Դեռ ոչինչ պահված չէ
+Tap ⋮ on any video and choose Download.	Հպեք ⋮ ցանկացած տեսանյութի վրա և ընտրեք «Ներբեռնել»։
+{} saved	Պահված է՝ {}
+{} free on the phone	Հեռախոսում ազատ է {}
+Save to: 	Պահել՝ 
+Movies & Music	Ֆիլմեր և երաժշտություն
+Save downloads to	Պահել ներբեռնումները
+Files already saved stay where they are	Արդեն պահված ֆայլերը մնում են իրենց տեղում
+Movies/Atube and Music/Atube	Movies/Atube և Music/Atube
+a part	հատված
+without sponsors	առանց հովանավորների
+Open with…	Բացել…
+No app can share these	Ոչ մի հավելված չի կարող կիսվել դրանցով
+Deleted	Ջնջվեց
+Paused	Դադարեցված
+Waiting for a network connection…	Սպասում ենք ցանցային կապի…
+Waiting…	Սպասում…
+Resume	Շարունակել
+Download removed	Ներբեռնումը հեռացվեց
+Download cancelled	Ներբեռնումը չեղարկվեց
+Remove	Հեռացնել
+No app can open this file	Ոչ մի հավելված չի կարող բացել այս ֆայլը
+Pause or play	Դադար կամ նվագարկում
+Next or previous video	Հաջորդ կամ նախորդ տեսանյութ
+Chapter after or before	Հաջորդ կամ նախորդ գլուխ
+Fullscreen or mini player	Լիաէկրան կամ մինի նվագարկիչ
+Up next	Հաջորդը
+Speed	Արագություն
+Close it	Փակել
+Brightness and volume	Պայծառություն և ձայն
+Nothing	Ոչինչ
+Two-finger tap	Երկու մատով հպում
+Two fingers left or right	Երկու մատով ձախ կամ աջ
+Two fingers up or down	Երկու մատով վերև կամ ներքև
+Double-tap the middle	Կրկնակի հպում մեջտեղում
+Swipe up in fullscreen	Սահեցնել վերև լիաէկրանում
+Swipe the sides in fullscreen	Սահեցնել կողքերը լիաէկրանում
+Swipe the mini player sideways	Սահեցնել մինի նվագարկիչը կողք
+Volume {}%	Ձայն {}%
+Brightness {}%	Պայծառություն {}%
+YouTube video	YouTube տեսանյութ
+Imported	Ներմուծված
+{} channels	{} ալիք
+{} playlists	{} երգացանկ
+{} watched videos	{} դիտված տեսանյութ
+nothing new	ոչինչ նոր
+That file isn't an export Atube can read	Այս ֆայլը Atube-ի կարդացվող արտահանում չէ
+Imported {}	Ներմուծվեց՝ {}
+Signed in	Մուտք եք գործել
+Not signed in	Մուտք չեք գործել
+Your recommendations, subscriptions, history and playlists	Ձեր առաջարկները, բաժանորդագրությունները, պատմությունը և երգացանկերը
+Videos play without an account. Sign in on Google's own page for yours.	Տեսանյութերը նվագարկվում են առանց հաշվի։ Ձերը տեսնելու համար մուտք գործեք Google-ի էջում։
+Sign in from {}	Մուտք {} սարքից
+Use {}'s Google sign-in here? It replaces any account signed in here. Google may sign both devices out if it notices.	Օգտագործե՞լ {} սարքի Google մուտքն այստեղ։ Այն կփոխարինի այստեղ մուտք գործած ցանկացած հաշիվ։ Google-ը կարող է երկու սարքերից էլ դուրս հանել, եթե նկատի։
+Signed in as {}	Մուտք եք գործել որպես {}
+Couldn't sign in: {}	Չհաջողվեց մուտք գործել՝ {}
+Use it	Օգտագործել
+No	Ոչ
+Sign out	Դուրս գալ
+Sign out? Signing in again goes through Google's page.	Դուրս գա՞լ։ Կրկին մուտքը կլինի Google-ի էջով։
+Signed out	Դուրս եկաք
+Incognito	Ինկոգնիտո
+No history, searches or resume points while it's on	Միացված ժամանակ պատմություն, որոնումներ և դիտման դիրքեր չեն պահվում
+Describe what you'd like to watch	Նկարագրեք, թե ինչ կցանկանայիք դիտել
+YOUR COLLECTION	ՁԵՐ ՀԱՎԱՔԱԾՈՒՆ
+Library	Գրադարան
+Everything you have watched and saved, in one place.	Այն ամենը, ինչ դիտել և պահել եք, մեկ տեղում։
+History (incognito)	Պատմություն (ինկոգնիտո)
+View all	Տեսնել բոլորը
+Videos you watch show up here.	Ձեր դիտած տեսանյութերը կհայտնվեն այստեղ։
+Remove from history	Հեռացնել պատմությունից
+Removed from history	Հեռացվեց պատմությունից
+Watch later	Դիտել ավելի ուշ
+Your account	Ձեր հաշիվը
+Liked videos	Հավանած տեսանյութեր
+Playlists on this phone, no account needed: tap ⋮ on a video, then Save to playlist.	Երգացանկեր այս հեռախոսում, առանց հաշվի. հպեք ⋮ տեսանյութի վրա, ապա «Պահել երգացանկում»։
+{} removed from history	Պատմությունից հեռացվեց՝ {}
+Search your history	Որոնել պատմության մեջ
+Nothing new is kept: no history, searches or resume points. It ends when Atube restarts, or after 90 minutes away.	Ոչ մի նոր բան չի պահվում՝ ոչ պատմություն, ոչ որոնումներ, ոչ դիտման դիրքեր։ Ավարտվում է Atube-ի վերագործարկմամբ կամ 90 րոպե բացակայելուց հետո։
+History cleared	Պատմությունը մաքրվեց
+Clear all history	Մաքրել ամբողջ պատմությունը
+No history yet	Պատմությունը դեռ դատարկ է
+Nothing matches “{}”	«{}»-ին ոչինչ չի համապատասխանում
+Remove from {}	Հեռացնել ցանկից՝ {}
+{} removed from {}	{} հեռացվեց «{}» ցանկից
+Rename	Վերանվանել
+Remove when watched	Հեռացնել դիտելուց հետո
+Unwatched only	Միայն չդիտվածները
+No videos yet	Տեսանյութեր դեռ չկան
+Tap ⋮ on a video, then Save to playlist.	Հպեք ⋮ տեսանյութի վրա, ապա «Պահել երգացանկում»։
+All watched	Բոլորը դիտված են
+Turn off Unwatched only to see them.	Անջատեք «Միայն չդիտվածները»՝ դրանք տեսնելու համար։
+Move up	Տեղափոխել վեր
+Move down	Տեղափոխել վար
+ {} min	 {} րոպե
+{} min	{} րոպե
+Show the last 30 days	Ցույց տալ վերջին 30 օրը
+Watched this week: {}	Այս շաբաթ դիտված՝ {}
+{} {} than last week	{} {}, քան անցյալ շաբաթ
+Watch time, 30 days	Դիտման ժամանակ, 30 օր
+{} in all, {} a day	Ընդամենը {}, օրական {}
+Watched most	Ամենաշատ դիտված
+Counted on this phone (and your other devices, once synced). Settings › History & privacy sets a limit, breaks and bedtime.	Հաշվվում է այս հեռախոսում (և ձեր մյուս սարքերում՝ համաժամեցումից հետո)։ Սահմանը, ընդմիջումները և քնի ժամը՝ Կարգավորումներ › Պատմություն և գաղտնիություն։
+Chat: HTTP {}	Զրույց՝ HTTP {}
+Chat ended	Զրույցն ավարտվեց
+This isn't an Atube backup	Սա Atube-ի պահուստային պատճեն չէ
+Lyrics: HTTP {}	Բառեր՝ HTTP {}
+Lyrics: LRCLIB is busy	Բառեր՝ LRCLIB-ը զբաղված է
+Channel	Ալիք
+Notifications	Ծանուցումներ
+Subscriptions	Բաժանորդագրություններ
+Continue	Շարունակել
+Atube is locked	Atube-ը կողպված է
+Unlock	Ապակողպել
+Unlock Atube	Ապակողպել Atube-ը
+Not a YouTube video, playlist or channel link	Սա YouTube-ի տեսանյութի, երգացանկի կամ ալիքի հղում չէ
+Incognito ended after 90 minutes away	Ինկոգնիտոն ավարտվեց 90 րոպե բացակայելուց հետո
+Sign-in cancelled	Մուտքը չեղարկվեց
+Close suggestions	Փակել առաջարկները
+Back	Հետ
+Search (incognito)	Որոնել (ինկոգնիտո)
+Search by voice	Ձայնային որոնում
+New chat	Նոր զրույց
+Offline · what's saved still plays	Անցանց · պահվածը դեռ նվագարկվում է
+Incognito is off	Ինկոգնիտոն անջատված է
+Incognito is on. Turn it off	Ինկոգնիտոն միացված է։ Անջատել
+Notifications, {} new	Ծանուցումներ, {} նոր
+signed in	մուտք գործած
+Account, {}	Հաշիվ, {}
+Account	Հաշիվ
+Ask Gemini: “{}”	Հարցնել Gemini-ին՝ «{}»
+Search on {}	Որոնել {} սարքում
+{} · playlist	{} · երգացանկ
+Use “{}”	Օգտագործել «{}»
+YouTube is rate-limiting this network. Try again later.	YouTube-ը սահմանափակում է այս ցանցի հարցումները։ Փորձեք ավելի ուշ։
+Age-restricted video: YouTube only plays it to signed-in accounts.	Տարիքային սահմանափակումով տեսանյութ. YouTube-ը այն նվագարկում է միայն մուտք գործած հաշիվների համար։
+This video isn't available.	Այս տեսանյութը հասանելի չէ։
+Network error: {}	Ցանցի սխալ՝ {}
+Video paused: the car is moving	Տեսանյութը դադարեցվեց. մեքենան շարժվում է
+Forced to the backup player (debug)	Միացվեց պահուստային նվագարկիչը (debug)
+Resumed at {}	Շարունակվեց՝ {}
+Start over	Սկզբից
+Chapter	Գլուխ
+Trying the backup player…	Փորձում ենք պահուստային նվագարկիչը…
+The backup player found no streams either	Պահուստային նվագարկիչն էլ հոսքեր չգտավ
+Video	Տեսանյութ
+Player closed	Նվագարկիչը փակվեց
+sound only	միայն ձայն
+silence skipping	լռության բացթողում
+no silence skipping	առանց լռության բացթողման
+no captions	առանց ենթագրերի
+{} captions	{} ենթագրեր
+Always {} for {}?	Միշտ {}՝ {} ալիքո՞ւմ
+Always	Միշտ
+Subtitles unavailable: {}	Ենթագրերը հասանելի չեն՝ {}
+Sleep timer: 10 more minutes	Քնի ժամաչափ՝ ևս 10 րոպե
+Daily limit reached ({})	Օրական սահմանը լրացավ ({})
+15 more minutes	Եվս 15 րոպե
+Time for a break?	Ընդմիջման ժամանա՞կն է
+Keep watching	Շարունակել դիտել
+It's past bedtime	Քնելու ժամն անցել է
+Sleep in 15 min	Անջատել 15 րոպեից
+No playable stream	Նվագարկելի հոսք չկա
+Back {} seconds	{} վայրկյան հետ
+Forward {} seconds	{} վայրկյան առաջ
+Player settings	Նվագարկիչի կարգավորումներ
+Exit fullscreen	Դուրս գալ լիաէկրանից
+Fullscreen	Լիաէկրան
+Minimize	Փոքրացնել
+Next frame	Հաջորդ կադր
+Previous frame	Նախորդ կադր
+Change the speed	Փոխել արագությունը
+☾ {} min	☾ {} րոպե
+Sleep timer	Քնի ժամաչափ
+Set loop end	Նշել կրկնման ավարտը
+End the looped part here	Ավարտել կրկնվող հատվածն այստեղ
+Loop {}–{}  ✕	Կրկնում {}–{}  ✕
+Stop looping	Դադարեցնել կրկնումը
+Skips silence  ✕	Լռությունը բաց է թողնվում  ✕
+Stop skipping silence	Չբաց թողնել լռությունը
+Silences play again	Լռությունները կրկին նվագարկվում են
+Frame by frame  ✕	Կադր առ կադր  ✕
+Stop going frame by frame	Դադարեցնել կադր առ կադրը
+Backup player	Պահուստային նվագարկիչ
+About the backup player	Պահուստային նվագարկիչի մասին
+yt-dlp found this video's streams; quality, captions and chapters aren't available	yt-dlp-ն գտավ այս տեսանյութի հոսքերը. որակը, ենթագրերը և գլուխները հասանելի չեն
+There's no picture to save	Պահելու պատկեր չկա
+Frame saved to Pictures/Atube	Կադրը պահվեց Pictures/Atube-ում
+View	Դիտել
+Couldn't save the frame	Չհաջողվեց պահել կադրը
+Up next in {}	Հաջորդը {} հետո
+Play now	Նվագարկել հիմա
+Skipped: {}	Բաց թողնվեց՝ {}
+Playing	Նվագարկվում է
+Nothing up next	Հաջորդը ոչինչ չկա
+No chapters	Գլուխներ չկան
+Last chapter	Վերջին գլուխ
+First chapter	Առաջին գլուխ
+From the start	Սկզբից
+2× speed	2× արագություն
+Zoomed to fill	Լցված էկրան
+Whole picture	Ամբողջ պատկերը
+Tap to unlock	Հպեք՝ ապակողպելու համար
+Video is off while the car is moving	Տեսանյութն անջատված է, քանի դեռ մեքենան շարժվում է
+Captions are off. Turn them on	Ենթագրերն անջատված են։ Միացնել
+Captions are on. Turn them off	Ենթագրերը միացված են։ Անջատել
+Speed, {}×	Արագություն, {}×
+Repeat: {}	Կրկնել՝ {}
+Sound only is on	Միայն ձայնը միացված է
+Sound only	Միայն ձայն
+Lock the screen	Կողպել էկրանը
+this part	այս հատվածը
+Skip {} ›	Բաց թողնել {} ›
+Skip this part	Բաց թողնել այս հատվածը
+Save frame	Պահել կադրը
+Save this frame	Պահել այս կադրը
+Jump to highlight	Անցնել գլխավոր պահին
+Jump to the video's highlight	Անցնել տեսանյութի գլխավոր պահին
+Highlight, {}	Գլխավոր պահ, {}
+Most replayed	Ամենաշատ վերադիտված
+Jump to the most replayed part	Անցնել ամենաշատ վերադիտված հատվածին
+Most replayed, {}	Ամենաշատ վերադիտված, {}
+● LIVE	● ՈՒՂԻՂ
+LIVE · −{}	ՈՒՂԻՂ · −{}
+Go to live	Անցնել ուղիղ եթերին
+Picture in picture	Նկար նկարի մեջ
+Open the comments	Բացել մեկնաբանությունները
+Open Up next	Բացել «Հաջորդը»
+Quarter-speed scrubbing	Քառորդ արագությամբ ոլորում
+Half-speed scrubbing	Կես արագությամբ ոլորում
+Undo the skip	Հետարկել բացթողումը
+Video id	Տեսանյութի ID
+{} · client {}	{} · կլիենտ {}
+Resolution	Լուծաչափ
+Codecs	Կոդեկներ
+Bitrate	Բիթրեյթ
+Decoder	Ապակոդավորիչ
+Dropped frames	Բաց թողնված կադրեր
+Bandwidth	Թողունակություն
+Buffer	Բուֆեր
+{} segments	{} հատված
+Off	Անջատված
+Pauses in {} min · shake for 10 more	Դադար {} րոպեից · թափահարեք՝ ևս 10-ի համար
+At the end of this video	Այս տեսանյութի վերջում
+At the end of this chapter	Այս գլխի վերջում
+skips silence	բաց է թողնում լռությունը
+Quality	Որակ
+Captions	Ենթագրեր
+Translate what's said	Թարգմանել խոսքը
+Audio track	Աուդիո ուղի
+Sound	Ձայն
+Repeat	Կրկնել
+Zoom	Մասշտաբ
+More speeds	Այլ արագություններ
+Slower	Դանդաղ
+Faster	Արագ
+Fill	Լցնել
+Stretch	Ձգել
+Fit	Տեղավորել
+Playing your downloaded copy	Նվագարկվում է ներբեռնված պատճենը
+Without the sponsored parts. 	Առանց գովազդային հատվածների։ 
+Tap to stream it instead	Հպեք՝ առցանց դիտելու համար
+Offline	Անցանց
+Auto · 	Ավտո · 
+ · mobile data	 · բջջային ինտերնետ
+Translated · {}	Թարգմանված · {}
+Original	Բնօրինակ
+Repeat and timer	Կրկնում և ժամաչափ
+Shuffle the queue	Խառնել հերթը
+{} videos queued	Հերթում՝ {} տեսանյութ
+Loop a part	Կրկնել հատվածը
+Starts here; then tap “Set loop end” on the video	Սկսվում է այստեղից. ապա տեսանյութում հպեք «Նշել ավարտը»
+From {}: tap to end it here	{}-ից. հպեք՝ այստեղ ավարտելու համար
+{}–{}: tap to stop	{}–{}. հպեք՝ դադարեցնելու համար
+From {}	{}-ից
+Saves data; the picture stops	Խնայում է տվյալները. պատկերը կանգնում է
+Skip silence	Բաց թողնել լռությունը
+Talks and podcasts go faster	Խոսքն ու փոդքասթներն ավելի արագ են
+Picture	Պատկեր
+Frame by frame	Կադր առ կադր
+The seek buttons step one frame	Առաջ/հետ կոճակները շարժվում են մեկ կադրով
+This picture, in your gallery	Այս կադրը՝ ձեր պատկերասրահում
+Stats for nerds	Տեխնիկական տվյալներ
+Remembered for {}	Հիշված է {}-ի համար
+Forget	Մոռանալ
+Auto	Ավտո
+Translate what's said and sung	Թարգմանել խոսքն ու երգը
+Into your language	Ձեր լեզվով
+Gemini listens to the video and translates what's said or sung, even without captions. Gemini gets the video's link. 	Gemini-ն լսում է տեսանյութը և թարգմանում խոսքն ու երգը, նույնիսկ առանց ենթագրերի։ Gemini-ն ստանում է տեսանյութի հղումը։ 
+Each line shows under the original, and the next videos follow in the same language.	Յուրաքանչյուր տող ցուցադրվում է բնօրինակի տակ, և հաջորդ տեսանյութերը շարունակվում են նույն լեզվով։
+Each line shows under the original, and the next videos follow in the same language. Uses the captions and Google Translate, so the captions are sent to Google. 	Յուրաքանչյուր տող ցուցադրվում է բնօրինակի տակ, և հաջորդ տեսանյութերը շարունակվում են նույն լեզվով։ Օգտագործվում են ենթագրերը և Google Translate-ը, ուստի ենթագրերն ուղարկվում են Google-ին։ 
+With a free Gemini API key (Settings › AI), Gemini listens to the video instead.	Gemini API-ի անվճար բանալիով (Կարգավորումներ › AI) տեսանյութը կլսի Gemini-ն։
+The language you pick plays on other videos too when they have it; the original otherwise.	Ձեր ընտրած լեզուն կնվագարկվի նաև այլ տեսանյութերում, եթե այն առկա է, հակառակ դեպքում՝ բնօրինակը։
+{} min left	Մնաց {} րոպե
+{} minutes	{} րոպե
+End of this video	Տեսանյութի վերջում
+End of this chapter	Գլխի վերջում
+The sound fades out over the last 30 seconds. Shake the phone to add 10 minutes.	Ձայնը մարում է վերջին 30 վայրկյանում։ Թափահարեք հեռախոսը՝ 10 րոպե ավելացնելու համար։
+Fit: the whole picture	Տեղավորել՝ ամբողջ պատկերը
+Fill: the edges cropped	Լցնել՝ եզրերը կտրված
+📌 Pinned	📌 Ամրացված
+Couldn't like it: {}	Չհաջողվեց հավանել: {}
+Unlike	Չեղարկել հավանումը
+Like	Հավանել
+  ♥ by the creator	  ♥ հեղինակից
+  · Creator replied	  · Հեղինակը պատասխանել է
+Reply	Պատասխանել
+Your comment	Ձեր մեկնաբանությունը
+Delete your comment?	Ջնջե՞լ ձեր մեկնաբանությունը
+It's gone from YouTube for good	Այն ընդմիշտ կջնջվի YouTube-ից
+Comment deleted	Մեկնաբանությունը ջնջվեց
+Couldn't delete it: {}	Չհաջողվեց ջնջել: {}
+Couldn't find that comment	Մեկնաբանությունը չգտնվեց
+Top	Լավագույն
+Newest	Նորագույն
+Search the comments	Որոնել մեկնաբանություններում
+In the {} loaded so far; scroll for more	Բեռնված {} մեկնաբանություններում. ոլորեք ավելիի համար
+{} replies	{} պատասխան
+Replies	Պատասխաններ
+More replies	Այլ պատասխաններ
+No comments	Մեկնաբանություններ չկան
+You	Դուք
+just now	հենց նոր
+Sign in to comment	Մուտք գործեք՝ մեկնաբանելու համար
+Editing your comment	Մեկնաբանության խմբագրում
+Replying to {}	Պատասխան {}-ին
+Cancel editing	Չեղարկել խմբագրումը
+Cancel reply	Չեղարկել պատասխանը
+Add a reply…	Ավելացնել պատասխան…
+Add a comment…	Ավելացնել մեկնաբանություն…
+YouTube didn't offer editing this comment here	YouTube-ը այստեղ թույլ չտվեց խմբագրել այս մեկնաբանությունը
+Comment edited	Մեկնաբանությունը խմբագրվեց
+Reply posted	Պատասխանը հրապարակվեց
+Comment posted	Մեկնաբանությունը հրապարակվեց
+Couldn't {}: {}	Չհաջողվեց {}: {}
+Save comment	Պահել մեկնաբանությունը
+Post reply	Հրապարակել պատասխանը
+Post comment	Հրապարակել մեկնաբանությունը
+Open player	Բացել նվագարկիչը
+Saved file	Պահված ֆայլ
+Close player	Փակել նվագարկիչը
+The queue	Հերթը
+This video	Այս տեսանյութը
+Equalizer, boost, stable volume	Էկվալայզեր, ուժեղացում, կայուն ձայն
+Play or pause	Նվագարկել կամ դադար
+More actions	Այլ գործողություններ
+Recommended	Առաջարկվող
+Nothing played yet	Դեռ ոչինչ չի նվագարկվել
+Loading…	Բեռնում…
+Home	Գլխավոր
+Back and forward	Հետ և առաջ
+Picture-in-picture	Նկար նկարի մեջ
+Lock (fullscreen)	Կողպել (լիաէկրան)
+{} of {}	{}/{}
+YouTube signed you out. Sign in again.	YouTube-ը դուրս բերեց ձեզ հաշվից։ Կրկին մուտք գործեք։
+YouTube answered HTTP {}	YouTube-ը պատասխանեց HTTP {}
+YouTube didn't take it	YouTube-ը չընդունեց
+Appearance	Արտաքին տեսք
+Player & sound	Նվագարկիչ և ձայն
+Gestures & controls	Ժեստեր և կառավարում
+Feeds & content	Հոսքեր և բովանդակություն
+History & privacy	Պատմություն և գաղտնիություն
+Backup & import	Պահուստ և ներմուծում
+Devices & sync	Սարքեր և համաժամացում
+Advanced	Լրացուցիչ
+Theme	Թեմա
+Your color	Ձեր գույնը
+Colors	Գույներ
+Wallpaper colors	Պաստառի գույներ
+Pick any color	Ընտրել ցանկացած գույն
+From your wallpaper	Ձեր պաստառից
+Your color, {}. Tap it to change.	Ձեր գույնը՝ {}։ Հպեք՝ փոխելու համար։
+Tonal	Տոնային
+Neutral	Չեզոք
+Vibrant	Վառ
+Expressive	Արտահայտիչ
+Rainbow	Ծիածան
+Fruit salad	Մրգային աղցան
+Monochrome	Միագույն
+True to the color	Գույնին հավատարիմ
+Content	Բովանդակություն
+System	Համակարգային
+Standard	Ստանդարտ
+Medium	Միջին
+High	Բարձր
+Contrast	Կոնտրաստ
+Fine-tune	Ճշգրտում
+Material mixes these into buttons, chips and backgrounds; Auto takes them from your color.	Material-ը դրանք խառնում է կոճակներում, չիպերում և ֆոներում. «Ավտո»-ն դրանք վերցնում է ձեր գույնից։
+Secondary	Երկրորդային
+Tertiary	Երրորդային
+Saved themes	Պահված թեմաներ
+Keep these colors to come back to them, or share them as a code.	Պահեք այս գույները՝ դրանց վերադառնալու համար, կամ կիսվեք դրանցով որպես կոդ։
+Use {}	Կիրառել {}
+{} is on	{}-ը միացված է
+My Atube colors, “{}”: {}	Իմ Atube գույները՝ «{}»: {}
+Share {}	Կիսվել {}-ով
+Delete {}	Ջնջել {}
+Name, or paste a code	Անուն կամ տեղադրեք կոդ
+{} imported and on	{}-ը ներմուծվեց և միացվեց
+Import	Ներմուծել
+{} icon. The launcher can take a minute to show it.	{} պատկերակ։ Գործարկիչում այն կարող է հայտնվել մեկ րոպեում։
+App icon	Հավելվածի պատկերակ
+{} icon	{} պատկերակ
+Match my colors: {}	Իմ գույներով՝ {}
+Hex code	Hex կոդ
+Hue	Երանգ
+Colorfulness	Հագեցվածություն
+Lightness	Պայծառություն
+Done	Պատրաստ է
+Caption text	Ենթագրերի տեքստ
+Caption background	Ենթագրերի ֆոն
+Caption 	Ենթագրերի 
+Background opacity	Ֆոնի անթափանցիկություն
+This is how captions look	Ենթագրերն այսպես են երևում
+Tabs	Ներդիրներ
+Checkbox shows a tab; the circle picks where the app starts.	Վանդակը ցույց է տալիս ներդիրը, շրջանակը՝ որտեղից է բացվում հավելվածը։
+Move {} up	Տեղափոխել {}-ը վեր
+Move {} down	Տեղափոխել {}-ը վար
+Muted words	Թաքցված բառեր
+Videos with one of these in the title don't show in Home, Subscriptions or Up next.	Այս բառերից որևէ մեկը վերնագրում պարունակող տեսանյութերը չեն ցուցադրվում Գլխավորում, Բաժանորդագրություններում և «Հաջորդը» բաժնում։
+Add a word	Ավելացնել բառ
+Add	Ավելացնել
+“{}” isn't muted any more	«{}»-ն այլևս թաքցված չէ
+Remove {}	Հեռացնել {}
+Muted channels	Թաքցված ալիքներ
+Unmute {}	Վերադարձնել {}
+Gemini API key	Gemini API բանալի
+For Ask Gemini (finding videos) and for translations where Gemini listens to the video. Free from Google AI Studio. 	«Հարցնել Gemini-ին»-ի (տեսանյութեր գտնելու) և այն թարգմանությունների համար, որտեղ Gemini-ն լսում է տեսանյութը։ Անվճար է Google AI Studio-ից։ 
+The key stays on this phone and isn't in backups; Gemini gets your messages and the links of the videos it listens to.	Բանալին մնում է այս հեռախոսում և չի ներառվում պահուստներում. Gemini-ն ստանում է ձեր հաղորդագրությունները և իր լսած տեսանյութերի հղումները։
+Paste the key	Տեղադրեք բանալին
+Show	Ցուցադրել
+Gemini key removed	Gemini բանալին հեռացվեց
+Gemini key saved	Gemini բանալին պահվեց
+App lock	Հավելվածի կողպում
+Atube opens with your fingerprint, face or screen lock. Playing in the background, PiP and the car stay unlocked.	Atube-ը բացվում է մատնահետքով, դեմքով կամ էկրանի կողպմամբ։ Ֆոնային նվագարկումը, PiP-ը և մեքենան մնում են անկողպ։
+Set a screen lock in the phone's settings first	Նախ սահմանեք էկրանի կողպում հեռախոսի կարգավորումներում
+Turn on the app lock	Միացնել հավելվածի կողպումը
+New videos download by themselves on Wi-Fi	Նոր տեսանյութերն ինքնաբերաբար ներբեռնվում են Wi-Fi-ով
+Turn on Auto-download on the page of a channel you follow. Checked every 3 hours, at most 10 videos at a time.	Միացրեք «Ինքնաներբեռնում»-ը ձեր հետևած ալիքի էջում։ Ստուգվում է 3 ժամը մեկ, միաժամանակ առավելագույնը 10 տեսանյութ։
+Checked every 3 hours, at most 10 videos at a time. On some phones (Xiaomi) Atube's battery setting needs No restrictions.	Ստուգվում է 3 ժամը մեկ, միաժամանակ առավելագույնը 10 տեսանյութ։ Որոշ հեռախոսներում (Xiaomi) Atube-ի մարտկոցի կարգավորումը պետք է լինի «Առանց սահմանափակումների»։
+Stop auto-downloads from {}	Դադարեցնել {}-ի ինքնաներբեռնումները
+Ready, on this phone	Պատրաստ է, այս հեռախոսում
+Checked when you first use AI	Ստուգվում է AI-ի առաջին օգտագործման ժամանակ
+Check	Ստուգել
+Sync with your other devices	Համաժամացնել ձեր այլ սարքերի հետ
+This phone and your monitor, or a TV: on the same Wi-Fi or the phone's hotspot	Այս հեռախոսը և ձեր մոնիտորը կամ հեռուստացույցը՝ նույն Wi-Fi-ում կամ հեռախոսի թեժ կետում
+Last synced 	Վերջին համաժամացումը՝ 
+Not synced yet	Դեռ համաժամացված չէ
+Sync now	Համաժամացնել հիմա
+{} forgotten	{}-ը մոռացվեց
+Remote for {}	Հեռակառավարում {}-ի համար
+Install Atube {} on {}	Տեղադրել Atube {}-ը {}-ում
+an older one	ավելի հին տարբերակ
+It has {}	Այնտեղ՝ {}
+Send sign-in to {}	Ուղարկել մուտքը {}-ին
+Pair a new device	Զուգակցել նոր սարք
+Send sign-in	Ուղարկել մուտքը
+This copies your Google sign-in to {}, and it's used there once someone there accepts. Google may sign both devices out if it notices.	Սա պատճենում է ձեր Google մուտքը {}-ում, և այն կօգտագործվի, երբ այնտեղ ինչ-որ մեկը հաստատի։ Google-ը կարող է նկատել և դուրս բերել երկու սարքերից։
+Does {} show this code?	{}-ը ցուցադրո՞ւմ է այս կոդը
+Code 	Կոդ 
+Paired with {}	Զուգակցված է {}-ի հետ
+Codes match	Կոդերը համընկնում են
+They differ	Տարբեր են
+On the other device, open Settings › Devices & sync › Pair a new device too (open for {}:{}).	Մյուս սարքում նույնպես բացեք Կարգավորումներ › Սարքեր և համաժամացում › Զուգակցել նոր սարք (բաց է {}:{}-ի համար)։
+Pairing ended. Close this and try again.	Զուգակցումն ավարտվեց։ Փակեք սա և նորից փորձեք։
+Tap to pair	Հպեք՝ զուգակցելու համար
+Through the network's gateway	Ցանցի դարպասի միջոցով
+When this device is on the other one's hotspot	Երբ այս սարքը մյուսի թեժ կետում է
+Checks every hour and tells you about new videos; signed in, YouTube's own notifications, replies too	Ժամը մեկ ստուգում է և տեղեկացնում նոր տեսանյութերի մասին. մուտք գործած լինելու դեպքում՝ նաև YouTube-ի ծանուցումները և պատասխանները
+Alerts may come late	Ծանուցումները կարող են ուշանալ
+The battery saver holds back Atube's checks. On Xiaomi phones also turn on Autostart in the app's info.	Մարտկոցի խնայողությունը սահմանափակում է Atube-ի ստուգումները։ Xiaomi հեռախոսներում միացրեք նաև Autostart-ը հավելվածի տվյալներում։
+Allow	Թույլատրել
+Backup saved	Պահուստը պահվեց
+Couldn't save the backup: {}	Չհաջողվեց պահել պահուստը: {}
+Backup restored	Պահուստը վերականգնվեց
+Couldn't restore: {}	Չհաջողվեց վերականգնել: {}
+Settings and data	Կարգավորումներ և տվյալներ
+Settings, the subscriptions on this phone, watch progress, groups and feed rules, in one file. Your account's sign-in is never in it.	Կարգավորումները, այս հեռախոսի բաժանորդագրությունները, դիտման առաջընթացը, խմբերն ու հոսքի կանոնները՝ մեկ ֆայլում։ Ձեր հաշվի մուտքը երբեք չի ներառվում։
+Save a backup	Պահել պահուստը
+Restore	Վերականգնել
+Watch progress stays on this phone. Restoring a backup replaces it, and its subscriptions are added to yours.	Դիտման առաջընթացը մնում է այս հեռախոսում։ Պահուստի վերականգնումը փոխարինում է այն, իսկ դրա բաժանորդագրություններն ավելացվում են ձերին։
+Google account	Google հաշիվ
+Style	Ոճ
+Colors from the video	Գույներ տեսանյութից
+The player takes its colors from the video's thumbnail	Նվագարկիչը գույները վերցնում է տեսանյութի մանրապատկերից
+Ambient glow	Միջավայրի լույս
+A soft light in the video's colors behind the player (dark themes)	Տեսանյութի գույներով մեղմ լույս նվագարկչի ետևում (մուգ թեմաներ)
+Reduce transparency	Նվազեցնել թափանցիկությունը
+Solid bars and sheets instead of frosted glass. Battery saver turns this on by itself.	Անթափանց վահանակներ՝ փոշեպատ ապակու փոխարեն։ Մարտկոցի խնայողությունն այն միացնում է ինքնաբերաբար։
+Layout	Դասավորություն
+Display size	Ցուցադրման չափ
+Everything bigger or smaller: search, buttons, cards and text. Long car screens start at 115 %.	Ամեն ինչ ավելի մեծ կամ փոքր՝ որոնում, կոճակներ, քարտեր և տեքստ։ Մեքենայի երկար էկրանները սկսում են 115 %-ից։
+Text size	Տեքստի չափ
+90 % is the default, a step smaller like YouTube's app. Captions follow it.	Լռելյայն 90 % է՝ մեկ քայլ փոքր, ինչպես YouTube-ի հավելվածում։ Ենթագրերը հետևում են դրան։
+Card size	Քարտի չափ
+Your size, set by pinching a feed	Ձեր չափը՝ սահմանված հոսքը մատներով սեղմելով
+Automatic. Pinch a feed with two fingers for bigger or smaller cards.	Ավտոմատ։ Սեղմեք հոսքը երկու մատով՝ ավելի մեծ կամ փոքր քարտերի համար։
+Reset	Զրոյացնել
+Grid	Սյունակներ
+Cards in columns. Off shows a list of rows.	Քարտերը սյունակներով։ Անջատված լինելու դեպքում՝ տողերի ցանկ։
+Compact	Կոմպակտ
+Smaller cards and thumbnails	Ավելի փոքր քարտեր և մանրապատկերներ
+Home screen	Գլխավոր էկրան
+Default quality	Լռելյայն որակ
+Auto (up to 1080p)	Ավտո (մինչև 1080p)
+On mobile data	Բջջային ինտերնետով
+Same as Wi-Fi	Ինչպես Wi-Fi-ով
+Autoplay recommendations	Ավտոնվագարկել առաջարկվողները
+When a video ends and nothing is queued, play a recommended one. The queue and playlists always continue.	Երբ տեսանյութն ավարտվում է, և հերթում ոչինչ չկա, նվագարկել առաջարկվողը։ Հերթը և երգացանկերը միշտ շարունակվում են։
+When you leave the app	Երբ դուրս եք գալիս հավելվածից
+Keep playing audio	Շարունակել աուդիոն
+Sound tools	Ձայնի գործիքներ
+Your own caption style	Ենթագրերի ձեր ոճը
+Off follows the phone's caption settings	Անջատված լինելու դեպքում կիրառվում են հեռախոսի ենթագրերի կարգավորումները
+Caption size	Ենթագրերի չափ
+Size	Չափ
+Caption colors	Ենթագրերի գույներ
+Caption edge	Ենթագրերի եզր
+Edge	Եզր
+Outline	Ուրվագիծ
+Shadow	Ստվեր
+Gestures	Ժեստեր
+Double-tap seeks	Կրկնակի հպմամբ տեղափոխում
+{} seconds	{} վայրկյան
+Two fingers: left is forward and right is back; with the tap on pause or play, a two-finger double-tap on a side jumps a chapter. 	Երկու մատով՝ ձախը առաջ է, աջը՝ հետ. եթե հպումը դադար/նվագարկում է, կողքին երկու մատով կրկնակի հպումն անցնում է հաջորդ գլխին։ 
+Always on the video: double-tap a side to seek, hold for 2× speed, slide sideways to scrub, pinch to fill the screen; in fullscreen, swipe down in the middle to leave. 	Միշտ տեսանյութի վրա՝ կրկնակի հպեք կողքին՝ տեղափոխվելու համար, պահեք՝ 2× արագության համար, սահեցրեք կողք՝ ոլորելու համար, մատներով բացեք՝ էկրանը լցնելու համար. լիաէկրանում սահեցրեք ներքև մեջտեղում՝ դուրս գալու համար։ 
+Swipe the mini player down to close it. In feeds: swipe a video left to hide it or right to add it to the queue, pinch for bigger or smaller cards, and tap the tab again to go back to the top.	Սահեցրեք մինի նվագարկիչը ներքև՝ այն փակելու համար։ Հոսքերում՝ սահեցրեք տեսանյութը ձախ՝ թաքցնելու, կամ աջ՝ հերթին ավելացնելու համար, մատներով սեղմեք՝ քարտերը մեծացնելու կամ փոքրացնելու համար, և նորից հպեք ներդիրին՝ վերև վերադառնալու համար։
+Player buttons	Նվագարկչի կոճակներ
+The buttons on the video; minimize, play or pause and the player settings always show.	Տեսանյութի վրայի կոճակները. փոքրացնելը, նվագարկում/դադարը և նվագարկչի կարգավորումները միշտ ցուցադրվում են։
+Skip sponsored segments	Բաց թողնել հովանավորվող հատվածները
+Only a 4-character hash prefix of the video id is sent to sponsor.ajay.app	sponsor.ajay.app է ուղարկվում միայն տեսանյութի id-ի հեշի 4 նիշանոց նախածանցը
+SponsorBlock categories	SponsorBlock-ի կատեգորիաներ
+Feeds	Հոսքեր
+Better titles (DeArrow)	Ավելի լավ վերնագրեր (DeArrow)
+Titles the community wrote instead of clickbait. Asked with the same 4-character hash prefix as SponsorBlock.	Համայնքի գրած վերնագրեր՝ clickbait-ի փոխարեն։ Հարցվում է հեշի նույն 4 նիշանոց նախածանցով, ինչ SponsorBlock-ում։
+DeArrow thumbnails	DeArrow մանրապատկերներ
+Community-picked frames instead of clickbait thumbnails. Loading them sends each video's id to dearrow-thumb.ajay.app.	Համայնքի ընտրած կադրեր՝ clickbait մանրապատկերների փոխարեն։ Դրանք բեռնելիս յուրաքանչյուր տեսանյութի id ուղարկվում է dearrow-thumb.ajay.app։
+Hide in all feeds	Թաքցնել բոլոր հոսքերում
+Hide live streams	Թաքցնել ուղիղ եթերները
+In Home, Subscriptions, Up next and Notifications; search and channels still show them	Գլխավորում, Բաժանորդագրություններում, «Հաջորդը»-ում և Ծանուցումներում. որոնումը և ալիքները դրանք դեռ ցույց են տալիս
+Hide upcoming	Թաքցնել սպասվողները
+Premieres and streams that haven't started	Պրեմիերաներ և չսկսված եթերներ
+Hide watched	Թաքցնել դիտվածները
+Videos you've seen 90% of	Տեսանյութեր, որոնց 90%-ը դիտել եք
+Dim watched	Խամրեցնել դիտվածները
+Watched videos look faded wherever they show	Դիտված տեսանյութերը խամրած են երևում ամենուր
+Show dislikes	Ցուցադրել չհավանումները
+Estimated counts from Return YouTube Dislike. Sends each video's id to returnyoutubedislikeapi.com.	Մոտավոր թվեր Return YouTube Dislike-ից։ Յուրաքանչյուր տեսանյութի id ուղարկվում է returnyoutubedislikeapi.com։
+Hide Shorts	Թաքցնել Shorts-ը
+In Home, Subscriptions, Up next and notifications. Search still shows them.	Գլխավորում, Բաժանորդագրություններում, «Հաջորդը»-ում և ծանուցումներում։ Որոնումը դեռ ցույց է տալիս դրանք։
+Muted words and channels	Թաքցված բառեր և ալիքներ
+Length, live streams, premieres and watched videos in Subscriptions	Տևողություն, ուղիղ եթերներ, պրեմիերաներ և դիտված տեսանյութեր Բաժանորդագրություններում
+Open	Բացել
+Watch history	Դիտումների պատմություն
+Empty	Դատարկ
+{} videos, kept on this phone (Library › History)	{} տեսանյութ՝ պահված այս հեռախոսում (Գրադարան › Պատմություն)
+Watch time	Դիտման ժամանակ
+Daily limit	Օրական սահմանաչափ
+1 hour	1 ժամ
+2 hours	2 ժամ
+3 hours	3 ժամ
+Take a break	Ընդմիջում
+Remind me to take a break	Հիշեցնել ընդմիջման մասին
+Every 30 minutes	30 րոպեն մեկ
+Every hour	Ժամը մեկ
+Every 90 minutes	90 րոպեն մեկ
+Bedtime	Քնելու ժամ
+Bedtime reminder	Քնելու ժամի հիշեցում
+10 PM to 6 AM	22:00-ից 06:00
+11 PM to 7 AM	23:00-ից 07:00
+Midnight to 7 AM	Կեսգիշերից 07:00
+Gentle: the limit and the break pause the video once, with a button to go on; bedtime only asks. Never while Android Auto or the car's screen is in use. Your time shows on the You tab.	Մեղմ՝ սահմանաչափն ու ընդմիջումը մեկ անգամ դադարեցնում են տեսանյութը՝ շարունակելու կոճակով, իսկ քնելու ժամը միայն հարցնում է։ Երբեք՝ Android Auto-ի կամ մեքենայի էկրանի օգտագործման ժամանակ։ Ձեր ժամանակը ցուցադրվում է «Դուք» ներդիրում։
+Lock after	Կողպման ժամկետ
+Lock again after	Կրկին կողպման ժամկետ
+At once	Անմիջապես
+1 minute	1 րոպե
+5 minutes	5 րոպե
+15 minutes	15 րոպե
+Hidden videos	Թաքցված տեսանյութեր
+None. Swipe a video left in a feed to hide it.	Չկան։ Թաքցնելու համար հոսքում սահեցրեք տեսանյութը ձախ։
+{} swiped away	Թաքցված է {}
+Show again	Կրկին ցուցադրել
+Hidden videos show again	Թաքցված տեսանյութերը կրկին ցուցադրվում են
+Search history	Որոնման պատմություն
+None yet, kept on this phone	Դեռ չկա, պահվում է այս հեռախոսում
+{} searches, kept on this phone	{} որոնում՝ պահված այս հեռախոսում
+Search history cleared	Որոնման պատմությունը մաքրվեց
+Cut sponsor segments	Կտրել հովանավորվող հատվածները
+Downloads leave out the SponsorBlock parts that playback skips (Feeds & content). The video id's hash prefix goes to SponsorBlock.	Ներբեռնումներում բացակայում են SponsorBlock-ի այն հատվածները, որոնք նվագարկումը բաց է թողնում (Հոսքեր և բովանդակություն)։ Տեսանյութի id-ի հեշի նախածանցն ուղարկվում է SponsorBlock-ին։
+Wi-Fi only	Միայն Wi-Fi
+Downloads wait for Wi-Fi. A phone's hotspot counts as mobile data.	Ներբեռնումները սպասում են Wi-Fi-ին։ Հեռախոսի թեժ կետը համարվում է բջջային ինտերնետ։
+Captions in videos	Ենթագրեր տեսանյութերում
+Your language and English, inside the video file (made by people, else automatic)	Ձեր լեզուն և անգլերենը՝ տեսանյութի ֆայլի մեջ (մարդկանց ստեղծած, այլապես՝ ավտոմատ)
+Auto-downloads	Ինքնաներբեռնումներ
+Auto-download quality	Ինքնաներբեռնման որակ
+Up to 720p	Մինչև 720p
+Up to 1080p	Մինչև 1080p
+Audio only (M4A)	Միայն աուդիո (M4A)
+Only while charging	Միայն լիցքավորելիս
+Auto-downloads and the offline mix, besides Wi-Fi	Ինքնաներբեռնումները և անցանց հավաքածուն՝ Wi-Fi-ից բացի
+Each night on Wi-Fi: a few videos you'd likely watch, ready offline, gone once watched. Up to 2 GB.	Ամեն գիշեր Wi-Fi-ով՝ մի քանի տեսանյութ, որոնք հավանաբար կդիտեք, պատրաստ անցանց, դիտելուց հետո ջնջվում են։ Մինչև 2 ԳԲ։
+Offline mix size	Անցանց հավաքածուի չափ
+How many	Քանակ
+5 videos	5 տեսանյութ
+10 videos	10 տեսանյութ
+20 videos	20 տեսանյութ
+Up to 480p	Մինչև 480p
+Build now	Ստեղծել հիմա
+Build the mix now	Ստեղծել հավաքածուն հիմա
+Instead of tonight. It downloads on Wi-Fi.	Այս գիշերվա փոխարեն։ Ներբեռնվում է Wi-Fi-ով։
+Building the offline mix	Անցանց հավաքածուն ստեղծվում է
+Save to	Պահելու վայր
+Save to: {}	Պահելու վայր՝ {}
+Also in the phone's Files, Gallery and music apps. Change it on the Downloads tab (Save to).	Նաև հեռախոսի Ֆայլեր, Պատկերասրահ և երաժշտական հավելվածներում։ Փոխեք այն Ներբեռնումներ ներդիրում (Պահելու վայր)։
+Summaries, questions, chapters, comment digests and plain-words feed rules run on the phone (Android AICore), from the video's captions.	Ամփոփումները, հարցերը, գլուխները, մեկնաբանությունների ամփոփումները և պարզ բառերով հոսքի կանոնները աշխատում են հեռախոսում (Android AICore)՝ տեսանյութի ենթագրերից։
+Order For you with Gemini Nano	«Ձեզ համար»-ի դասավորում Gemini Nano-ով
+Signed out, Home's For you is put in order on the phone from your recent videos. The Gemini API is never asked: your history stays here.	Հաշվից դուրս լինելիս Գլխավորի «Ձեզ համար»-ը դասավորվում է հեռախոսում՝ ձեր վերջին տեսանյութերից։ Gemini API-ին երբեք չի դիմվում. ձեր պատմությունը մնում է այստեղ։
+This device's name	Այս սարքի անունը
+Paired devices	Զուգակցված սարքեր
+Paired devices share watch history and resume points, the subscriptions and playlists kept on this phone, groups, feed rules, bells and watch time, on the same Wi-Fi or the phone's hotspot, with no server in between. Each device has its own key; pairing compares a code on both screens.	Զուգակցված սարքերը կիսում են դիտումների պատմությունը և դադարի կետերը, այս հեռախոսում պահված բաժանորդագրություններն ու երգացանկերը, խմբերը, հոսքի կանոնները, զանգակները և դիտման ժամանակը՝ նույն Wi-Fi-ում կամ հեռախոսի թեժ կետում, առանց միջանկյալ սերվերի։ Յուրաքանչյուր սարք ունի իր բանալին. զուգակցման ժամանակ երկու էկրաններին կոդ է համեմատվում։
+Import from another app	Ներմուծել այլ հավելվածից
+Subscriptions, playlists and watch history from NewPipe (its backup .zip or subscriptions .json), LibreTube (its backup .json), 	Բաժանորդագրություններ, երգացանկեր և դիտումների պատմություն NewPipe-ից (դրա պահուստային .zip կամ subscriptions .json), LibreTube-ից (դրա պահուստային .json), 
+FreeTube (its .db files) or Google Takeout (subscriptions.csv). Only what's new is added.	FreeTube-ից (դրա .db ֆայլերը) կամ Google Takeout-ից (subscriptions.csv)։ Ավելացվում է միայն նորը։
+Choose a file	Ընտրել ֆայլ
+Stats for nerds and fine speed	Տեխնիկական տվյալներ և ճշգրիտ արագություն
+In the player's settings: the stream's details, and a speed slider from 0.25× to 4×	Նվագարկչի կարգավորումներում՝ հոսքի մանրամասները և արագության սահիչ 0.25×-ից 4×
+Fine-tune colors	Գույների ճշգրտում
+When a video won't load, yt-dlp (the downloads' engine) tries to find its streams. No quality menu, captions or chapters then.	Երբ տեսանյութը չի բեռնվում, yt-dlp-ն (ներբեռնումների շարժիչը) փորձում է գտնել դրա հոսքերը։ Այդ դեպքում որակի ընտրացանկ, ենթագրեր և գլուխներ չկան։
+More SponsorBlock categories	SponsorBlock-ի այլ կատեգորիաներ
+Download engine	Ներբեռնման շարժիչ
+yt-dlp starts with the first download and updates itself daily	yt-dlp-ն գործարկվում է առաջին ներբեռնման հետ և թարմացվում ամեն օր
+Update now	Թարմացնել հիմա
+Show tips again	Կրկին ցուցադրել հուշումները
+No tips dismissed	Փակված հուշումներ չկան
+{} dismissed	Փակված՝ {}
+Skip	Բաց թողնել
+Mute	Անձայն
+Size {} %	Չափ՝ {} %
+Text {} %	Տեքստ՝ {} %
+Auto quality	Ավտոմատ որակ
+{}p on mobile data	{}p բջջային ինտերնետով
+stable volume	կայուն ձայն
+What each swipe and tap does, and the player's buttons	Ինչ է անում յուրաքանչյուր սահեցում և հպում, և նվագարկչի կոճակները
+New-video alerts	Նոր տեսանյութերի ծանուցումներ
+SponsorBlock, DeArrow and muted words	SponsorBlock, DeArrow և թաքցված բառեր
+Incognito is on	Ինկոգնիտոն միացված է
+History, incognito, hidden videos and searches	Պատմություն, ինկոգնիտո, թաքցված տեսանյութեր և որոնումներ
+Saved to 	Պահվում է՝ 
+{} auto-download channels	{} ալիքի ինքնաներբեռնում
+sponsors cut	հովանավորները կտրված են
+Gemini Nano ready	Gemini Nano-ն պատրաստ է
+API key saved	API բանալին պահված է
+No API key	API բանալի չկա
+On · no devices paired yet	Միացված · զուգակցված սարքեր դեռ չկան
+Stats for nerds, fine-tune colors, the download engine, tips	Տեխնիկական տվյալներ, գույների ճշգրտում, ներբեռնման շարժիչ, հուշումներ
+MAKE IT YOURS	ԴԱՐՁՐԵՔ ՁԵՐԸ
+Tune your viewing experience.	Կարգավորեք դիտման փորձառությունը։
+Search settings	Որոնել կարգավորումներում
+Free software (GPL-3.0). Built on NewPipeExtractor, yt-dlp, SponsorBlock, DeArrow and Return YouTube Dislike. Not affiliated with YouTube.	Ազատ ծրագիր (GPL-3.0)։ Ստեղծված է NewPipeExtractor-ի, yt-dlp-ի, SponsorBlock-ի, DeArrow-ի և Return YouTube Dislike-ի հիման վրա։ Կապված չէ YouTube-ի հետ։
+No setting matches “{}”.	«{}»-ին համապատասխանող կարգավորում չկա։
+in {}	{}-ում
+The sound tools appear once a video has played.	Ձայնի գործիքները հայտնվում են տեսանյութ նվագարկելուց հետո։
+Equalizer	Էկվալայզեր
+Volume boost	Ձայնի ուժեղացում
+Stable volume	Կայուն ձայն
+Evens out loud and quiet parts, and one video against the next	Հավասարեցնում է բարձր և ցածր հատվածները, ինչպես նաև մի տեսանյութը մյուսի համեմատ
+Sponsor	Հովանավոր
+Self-promotion	Ինքնագովազդ
+Like/subscribe reminder	Հավանելու/բաժանորդագրվելու հիշեցում
+Intro	Ներածություն
+Endcards	Վերջնական էկրաններ
+Preview/recap	Նախադիտում/ամփոփում
+Hook/greetings	Կեռիկ/ողջույններ
+Non-music part	Ոչ երաժշտական հատված
+Tangents/jokes	Շեղումներ/կատակներ
+Highlight	Գլխավոր պահ
+Exclusive access	Բացառիկ հասանելիություն
+Chapters from viewers	Գլուխներ դիտողներից
+Couldn't update	Չհաջողվեց թարմացնել
+That's not newer	Սա ավելի նոր չէ
+Built for {}, not this device	Ստեղծված է {}-ի համար, ոչ այս սարքի
+Bad size	Սխալ չափ
+Too much to send at once	Չափազանց շատ է միանգամից ուղարկելու համար
+Refused a message of {} bytes	Մերժվեց {} բայթանոց հաղորդագրություն
+No certificate	Վկայական չկա
+Not a paired device	Զուգակցված սարք չէ
+Not paired	Զուգակցված չէ
+Not a video	Տեսանյութ չէ
+Unknown message	Անհայտ հաղորդագրություն
+Atube isn't open on {}	Atube-ը բաց չէ {}-ում
+Nothing is playing on {}	{}-ում ոչինչ չի նվագարկվում
+Not a session	Սեանս չէ
+Allow Atube to install apps on {}, then send it again	Թույլատրեք Atube-ին տեղադրել հավելվածներ {}-ում, ապա նորից ուղարկեք
+It said no	Մերժեց
+Sending Atube {}…	Ուղարկվում է Atube {}…
+Not found on this network	Այս ցանցում չի գտնվել
+Sending {} %	Ուղարկվում է {} %
+Sent: confirm the update on {}	Ուղարկվեց: հաստատեք թարմացումը {}-ում
+Couldn't send it: {}	Չհաջողվեց ուղարկել: {}
+The update stopped short	Թարմացումը կիսատ ընդհատվեց
+{} isn't on this network	{}-ը այս ցանցում չէ
+search on {}	որոնել {}-ում
+reach {}	կապվել {}-ի հետ
+Searching on {}	Որոնում {}-ում
+Sign in first	Նախ մուտք գործեք
+send it	ուղարկել
+{} is asking to use it	{}-ում սպասում են հաստատման
+{}'s clock is {} min off: the newest changes may not win	{}-ի ժամացույցը {} րոպեով շեղված է. վերջին փոփոխությունները կարող են չկիրառվել
+Synced 	Համաժամացված 
+Couldn't sync: {}	Չհաջողվեց համաժամացնել: {}
+Playing on {}	Նվագարկվում է {}-ում
+A video	Տեսանյութ
+Synced	Համաժամացված
+Sen	Ուղարկվ
+Too many tries: wait a minute	Չափազանց շատ փորձեր. սպասեք մեկ րոպե
+Pairing broke off	Զուգակցումն ընդհատվեց
+Couldn't pair: {}	Չհաջողվեց զուգակցել: {}
+No gateway on this network	Այս ցանցում դարպաս չկա
+Not pairing	Զուգակցում չի կատարվում
+The other device's answer didn't match: try again	Մյուս սարքի պատասխանը չհամընկավ. նորից փորձեք
+The codes didn't match, so nothing was paired	Կոդերը չհամընկան, ուստի ոչինչ չզուգակցվեց
+unknown reason	անհայտ պատճառ
+Couldn't install the update: {}	Չհաջողվեց տեղադրել թարմացումը: {}
+Light	Բաց
+Dark	Մուգ
+Black	Սև
+Azure	Լազուր
+Indigo	Ինդիգո
+Violet	Մանուշակագույն
+Pink	Վարդագույն
+Red	Կարմիր
+Orange	Նարնջագույն
+Amber	Սաթագույն
+Lime	Լայմ
+Green	Կանաչ
+Teal	Ծովագույն
+Cyan	Երկնագույն
+Slate	Մոխրակապույտ
+Graphite	Գրաֆիտ
+Close sheet	Փակել վահանակը
+Couldn't load this	Չհաջողվեց բեռնել
+Loading	Բեռնում
+1 video	1 տեսանյութ
+Dismiss tip	Փակել հուշումը
+Clear the search	Մաքրել որոնումը
+No app can open {}	Ոչ մի հավելված չի կարող բացել {}
+Details	Մանրամասներ
+Live chat	Ուղիղ զրույց
+Lyrics	Երգի բառեր
+Transcript	Սղագրություն
+Show the description	Ցուցադրել նկարագրությունը
+  ·  …more	  ·  …ավելին
+Try the backup player	Փորձել պահեստային նվագարկիչը
+Open the channel	Բացել ալիքը
+On	Միացված
+Ask AI	Հարցնել AI-ին
+Couldn't rate it: {}	Չհաջողվեց գնահատել: {}
+Liked	Հավանված
+Dislike	Չհավանել
+Share link	Կիսվել հղումով
+Share at {}	Կիսվել {} պահից
+Copy link	Պատճենել հղումը
+YouTube link	YouTube հղում
+Link copied	Հղումը պատճենվեց
+Open the live chat	Բացել ուղիղ զրույցը
+Live chat replay	Ուղիղ զրույցի կրկնություն
+What was said, as the video plays	Ինչ է ասվել՝ տեսանյութին զուգահեռ
+What's being said now	Ինչ են ասում հիմա
+Show on the video	Ցուցադրել տեսանյութի վրա
+The line being sung, where captions go	Երգվող տողը՝ ենթագրերի տեղում
+No lyrics found	Երգի բառեր չգտնվեցին
+LRCLIB doesn't have this song, or its title doesn't say the artist.	LRCLIB-ը չունի այս երգը, կամ դրա վերնագրում կատարողը նշված չէ։
+Search the lyrics	Որոնել երգի բառերում
+Lyrics from LRCLIB	Երգի բառերը՝ LRCLIB-ից
+Description	Նկարագրություն
+{} chapters	{} գլուխ
+The video's words, to read and search	Տեսանյութի բառերը՝ կարդալու և որոնելու համար
+Autoplay	Ավտոնվագարկում
+It won't play next	Այն հաջորդը չի նվագարկվի
+Don't play this next	Հաջորդը չնվագարկել
+Queue · {}	Հերթ · {}
+Shuffle is on	Խառնումը միացված է
+Sleep timer is on	Քնի ժամաչափը միացված է
+Queue	Հերթ
+Save as a playlist	Պահել որպես երգացանկ
+Clear the queue	Մաքրել հերթը
+Queue cleared	Հերթը մաքրվեց
+Drag to move	Քաշեք՝ տեղափոխելու համար
+Removed from the queue	Հեռացվեց հերթից
+Remove from the queue	Հեռացնել հերթից
+No transcript	Սղագրություն չկա
+Search the transcript	Որոնել սղագրությունում
+Not found	Չի գտնվել
+Nothing matches “{}”.	«{}»-ին ոչինչ չի համապատասխանում։
+Play from here	Նվագարկել այստեղից
+Nothing to continue	Շարունակելու բան չկա
+Videos you start show up here	Ձեր սկսած տեսանյութերը կհայտնվեն այստեղ
+Live	Ուղիղ
+This video's comments are turned off	Այս տեսանյութի մեկնաբանություններն անջատված են
+These comments can't be sorted	Այս մեկնաբանությունները հնարավոր չէ դասավորել
+Not interested	Չի հետաքրքրում
+Don't recommend channel	Չառաջարկել ալիքը
+Got it. You won't see this video in your feeds	Հասկանալի է։ Այս տեսանյութն այլևս չի երևա ձեր ժապավեններում
+Cut a part	Կտրել հատված
+Download only the piece you choose	Ներբեռնել միայն ընտրված հատվածը
+Start	Սկիզբ
+End	Վերջ
+Cutting…	Կտրում ենք…
+Length {}, may start a moment early. Choose a quality:	Տևողությունը՝ {}, կարող է սկսվել մի փոքր շուտ։ Ընտրեք որակը՝
+Set start	Սկիզբն այստեղ
+Set end	Վերջն այստեղ
+Preview isn't available	Նախադիտումը հասանելի չէ
+Gemini didn't choose in time, so here's what YouTube found:	Gemini-ն չհասցրեց ընտրել, ահա թե ինչ գտավ YouTube-ը՝
+Gemini is taking too long	Gemini-ն չափազանց երկար է պատասխանում
+Gemini model	Gemini մոդել
+Couldn't read Google's list of models	Չհաջողվեց ստանալ Google-ի մոդելների ցանկը
+If it's busy or too slow, another one answers	Եթե այն զբաղված է կամ դանդաղ է, կպատասխանի մեկ ուրիշը
+{} didn't answer, so {} did.	{}-ը չպատասխանեց, ուստի պատասխանեց {}-ը։
+✓ Auto	✓ Ավտո

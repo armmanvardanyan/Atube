@@ -1,0 +1,18 @@
+# Build output and local machine files
+build/
+.gradle/
+.kotlin/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+# Swift Package Manager's build output (ios/AtubeCore)
+.build/
+
+# Signing keys never belong in the repo
+*.jks
+*.keystore
+
+# Local notes for coding agents
+AGENTS.md

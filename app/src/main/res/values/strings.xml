@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher shortcuts (long-press the app icon) -->
+    <string name="shortcut_search">Search</string>
+    <string name="shortcut_downloads">Downloads</string>
+    <!-- The home-screen widget -->
+    <string name="widget_title">Continue watching</string>
+    <string name="widget_description">The video to continue, and search</string>
+</resources>

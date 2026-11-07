@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- An "A" whose counter is a play triangle, inside the adaptive icon's 66 dp safe zone. -->
+    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+        android:pathData="M54,26L78,82H67L63,72H45L41,82H30Z M49,47L62,56L49,65Z" />
+</vector>
