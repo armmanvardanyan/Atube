@@ -14,7 +14,7 @@ No ads · No tracking · No Google Play services · No account needed
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
-[**Download**](https://github.com/armmanvardanyan/Atube/releases/latest) ·
+[**Download APKs**](https://github.com/armmanvardanyan/Atube/releases) ·
 [User guide](docs/USER_GUIDE.md) ·
 [Privacy](docs/PRIVACY.md) ·
 [Architecture](docs/ARCHITECTURE.md) ·
@@ -79,7 +79,7 @@ Every feature is explained in the [user guide](docs/USER_GUIDE.md).
 
 ## Install
 
-Atube isn't on Google Play, because third-party YouTube clients aren't allowed there. Download the APK for your device from the [latest release](https://github.com/armmanvardanyan/Atube/releases/latest):
+Atube isn't on Google Play, because third-party YouTube clients aren't allowed there. Download the APK for your device from [GitHub Releases](https://github.com/armmanvardanyan/Atube/releases):
 
 | File | For |
 |---|---|
